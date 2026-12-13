@@ -1,272 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Projects | Sujal Ramesh</title>
-  <meta name="description" content="Detailed write-ups of Sujal Ramesh's game projects, with build notes and tech stacks." />
+  <meta name="description" content="Every game Sujal Ramesh has worked on, with what he built and the tools behind it." />
   <meta name="author" content="Sujal Ramesh" />
   <link rel="canonical" href="https://sujal-hiro.github.io/sujalramesh.github.io/projects.html" />
-  <meta name="theme-color" content="#050706" />
+  <meta name="theme-color" content="#0f0e0d" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://sujal-hiro.github.io/sujalramesh.github.io/projects.html" />
   <meta property="og:title" content="Projects | Sujal Ramesh" />
-  <meta property="og:description" content="Detailed write-ups of Sujal Ramesh's game projects, with build notes and tech stacks." />
+  <meta property="og:description" content="Every game Sujal Ramesh has worked on, with what he built and the tools behind it." />
   <meta property="og:image" content="https://sujal-hiro.github.io/sujalramesh.github.io/Images/og-cover.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Projects | Sujal Ramesh" />
-  <meta name="twitter:description" content="Detailed write-ups of Sujal Ramesh's game projects, with build notes and tech stacks." />
-  <meta name="twitter:image" content="https://sujal-hiro.github.io/sujalramesh.github.io/Images/og-cover.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./assets/css/tokens.css?v=8" />
-  <link rel="stylesheet" href="./assets/css/base.css?v=8" />
-  <link rel="stylesheet" href="./assets/css/layout.css?v=8" />
-  <link rel="stylesheet" href="./assets/css/components.css?v=8" />
-  <link rel="stylesheet" href="./assets/css/effects.css?v=8" />
-  <link rel="stylesheet" href="./assets/css/games.css?v=8" />
-  <link rel="stylesheet" href="./assets/css/pages.css?v=8" />
-  <!-- motion.css last: every preference query lives there and must win -->
-  <link rel="stylesheet" href="./assets/css/motion.css?v=8" />
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Nanum+Pen+Script&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/home.css?v=9" />
+  <link rel="stylesheet" href="./assets/css/pages.css?v=9" />
   <link rel="shortcut icon" type="image/png" href="Images/Icon-Website.png">
-
 </head>
-
-<body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
-
-
-  <header class="site-header" id="siteHeader">
-    <div class="wrap">
-      <a href="index.html" class="brand"><b>Sujal Ramesh</b> <span>Game Developer</span></a>
-
-      <nav class="nav" id="nav">
-        <a href="index.html">Home</a>
-        <a href="portfolio.html">Gallery</a>
-      </nav>
-
-              <button type="button" class="icon-btn nav-toggle" id="navBtn" aria-label="Toggle menu"
-          aria-expanded="false" aria-controls="nav">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" aria-hidden="true">
-            <path d="M3 6h18M3 12h18M3 18h18" />
-          </svg>
-        </button>
-    </div>
-  </header>
-
-  <main id="main">
-    <div class="wrap">
-      <div class="page-head">
-        <h1>Works &amp; Projects</h1>
-        <p>Eight games and prototypes, from Play Store releases to game-jam winners: what they are, what I
-          built, and what I learned.</p>
-      </div>
-
-      <article class="project reveal" id="project-1">
-        <div class="project__meta">
-          <p class="project__index label">01</p>
-          <h2>Spin Android game</h2>
-          <p>2D Hyper Casual game where it includes simple player mechanics, dodgeable enemies and collectable assets. We tried implementing AI enemy to our game but unfortunately it didn&#x27;t turn out well.</p>
-          <ul class="project__points">
-            <li>Utilised a variety of plugins, including LeanTween and Camera shake effects.</li>
-            <li>Particle effects were employed to enhance the game&#x27;s clarity and appearance.</li>
-            <li>There are basic gameplay elements, animations, post-processing effects, and sound effects in this game.</li>
-            <li>My friend and I under the name Steadfaststudios published the game on the PlayStore.</li>
-          </ul>
-          <div class="tags"><span class="tag">Hyper Casual</span><span class="tag">Playstore Project</span><span class="tag">Android</span><span class="tag">Collaboration</span></div>
-          <a class="link" href="https://play.google.com/store/apps/details?id=com.Steadfaststudios.Spin" target="_blank" rel="noopener noreferrer">View project <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-        <div class="project__media">
-            <button type="button" class="shot" data-src="Images/image_50.webp" data-type="image" aria-label="View Spin Android game screenshot"><img src="Images/image_50.webp" alt="Spin Android game screenshot" loading="lazy" decoding="async"></button>
-            <button type="button" class="shot shot--video" data-src="Images/video_9.mp4" data-type="video" aria-label="Play Spin Android game clip"><video src="Images/preview_video_9.mp4" poster="Images/poster_video_9.jpg" muted loop
-            playsinline preload="none"></video></button>
-            <button type="button" class="shot" data-src="Images/image_52.webp" data-type="image" aria-label="View Spin Android game screenshot"><img src="Images/image_52.webp" alt="Spin Android game screenshot" loading="lazy" decoding="async"></button>
-        </div>
-      </article>
-      <article class="project reveal" id="project-2">
-        <div class="project__meta">
-          <p class="project__index label">02</p>
-          <h2>Square Madness</h2>
-          <p>The game&#x27;s mechanics are straightforward; the player must avoid enemy bombs and spikes while collecting points like gold, gems, and other valuable items. I primarily worked on the UI Design, sprites, and animations for it. The first game created in Unity and released on the PlayStore was this one. I gained a better understanding of UI and asset creation thanks to this game.</p>
-          <ul class="project__points">
-            <li>Starting with this game and uploading it to the play store was done completely without any prior game development knowledge.</li>
-            <li>As a UI and game designer, I gained a lot of experience and knowledge about tools that are utilised in Unity.</li>
-            <li>While developing this game, I learnt how to use prefabs effectively and learned about different sprites, sprite sheets, the UI canvas, scene management, build settings, and player preferences. In-game Unity advertisements.</li>
-          </ul>
-          <div class="tags"><span class="tag">First Game</span><span class="tag">Collaboration</span><span class="tag">2D Casual Game</span><span class="tag">Android</span></div>
-          <a class="link" href="https://play.google.com/store/apps/details?id=com.IdeekayStudios.SqaureMadness" target="_blank" rel="noopener noreferrer">View project <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-        <div class="project__media">
-            <button type="button" class="shot" data-src="Images/image_9.webp" data-type="image" aria-label="View Square Madness screenshot"><img src="Images/image_9.webp" alt="Square Madness screenshot" loading="lazy" decoding="async"></button>
-            <button type="button" class="shot shot--video" data-src="Images/video_4.mp4" data-type="video" aria-label="Play Square Madness clip"><video src="Images/preview_video_4.mp4" poster="Images/poster_video_4.jpg" muted loop
-            playsinline preload="none"></video></button>
-            <button type="button" class="shot" data-src="Images/image_56.webp" data-type="image" aria-label="View Square Madness screenshot"><img src="Images/image_56.webp" alt="Square Madness screenshot" loading="lazy" decoding="async"></button>
-        </div>
-      </article>
-      <article class="project reveal" id="project-3">
-        <div class="project__meta">
-          <p class="project__index label">03</p>
-          <h2>It&#x27;s All About Us!</h2>
-          <p>It&#x27;s a cooperative local multiplayer game with a dualistic premise. As a programmer and team leader, I gained a lot of knowledge via this project. It aided in my learning more about team leadership and finishing a game within a set amount of time.</p>
-          <ul class="project__points">
-            <li>Supervised a group of six people who worked on a duality-based game for the Chennai Global Game Jam.</li>
-            <li>Successfully created the game in the allotted 48 hours and uploaded it on their website.</li>
-            <li>The amount of duties I had as the team leader was excessive, yet our group was strong enough to solve many issues. We all closely collaborated on this game, faced numerous challenges, and found solutions.</li>
-            <li>With our dedication and enthusiasm for game development, we were recognised as winners at the Chennai Global Game Jam.</li>
-            <li>For desktop platforms like Windows 10/10.1/11, Mac OS, etc.</li>
-          </ul>
-          <div class="tags"><span class="tag">Chennai Global Game Jam Winners - 2022</span><span class="tag">Local Multiplayer</span><span class="tag">Duality Theme</span><span class="tag">Team Lead</span><span class="tag">PC</span></div>
-          <a class="link" href="https://youtu.be/8jC3e6yOQYM" target="_blank" rel="noopener noreferrer">View project <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-        <div class="project__media">
-            <button type="button" class="shot" data-src="Images/image_5.webp" data-type="image" aria-label="View It&#x27;s All About Us! screenshot"><img src="Images/image_5.webp" alt="It&#x27;s All About Us! screenshot" loading="lazy" decoding="async"></button>
-            <button type="button" class="shot shot--video" data-src="Images/video_8.mp4" data-type="video" aria-label="Play It&#x27;s All About Us! clip"><video src="Images/preview_video_8.mp4" poster="Images/poster_video_8.jpg" muted loop
-            playsinline preload="none"></video></button>
-            <button type="button" class="shot" data-src="Images/image_19.webp" data-type="image" aria-label="View It&#x27;s All About Us! screenshot"><img src="Images/image_19.webp" alt="It&#x27;s All About Us! screenshot" loading="lazy" decoding="async"></button>
-        </div>
-      </article>
-      <article class="project reveal" id="project-4">
-        <div class="project__meta">
-          <p class="project__index label">04</p>
-          <h2>Try Dodging</h2>
-          <p>A hyper-casual game with an endless run that was created using the Build Box game engine. It requires the player to gather points. While creating this game, I gained a lot of knowledge and experiences with how nodes can be implemented in games.</p>
-          <div class="tags"><span class="tag">BuildBox Engine</span><span class="tag">3D Hyper Casual</span><span class="tag">Solo Project</span><span class="tag">Fast Paced</span></div>
-          <a class="link" href="https://youtu.be/I-VNEEGx-AY" target="_blank" rel="noopener noreferrer">View project <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-        <div class="project__media">
-            <button type="button" class="shot" data-src="Images/image_44.webp" data-type="image" aria-label="View Try Dodging screenshot"><img src="Images/image_44.webp" alt="Try Dodging screenshot" loading="lazy" decoding="async"></button>
-            <button type="button" class="shot shot--video" data-src="Images/video_3.mp4" data-type="video" aria-label="Play Try Dodging clip"><video src="Images/preview_video_3.mp4" poster="Images/poster_video_3.jpg" muted loop
-            playsinline preload="none"></video></button>
-            <button type="button" class="shot" data-src="Images/image_67.png" data-type="image" aria-label="View Try Dodging screenshot"><img src="Images/image_67.png" alt="Try Dodging screenshot" loading="lazy" decoding="async"></button>
-        </div>
-      </article>
-      <article class="project reveal" id="project-5">
-        <div class="project__meta">
-          <p class="project__index label">05</p>
-          <h2>AR Applications</h2>
-          <p>The first AR project was completed utilising the Unity Engine and its AR, XR, and Vuforia SDK plugins. It&#x27;s an AR-based game that makes use of the camera on gadgets like mobile phones and webcams. This game is designed for Android smartphones. To play, simply position the camera on the device and press the start button. Balloons will then keep dropping from the top,</p>
-          <ul class="project__points">
-            <li>Vuforia SDKs were mostly used with Image targets, and work was done with single-level, multiple-level, and other ITs.</li>
-            <li>In Unity, I worked on AR buttons, and I utilised this to make a piano project.</li>
-            <li>Vuforia was used in numerous projects, including the solar system project, the piano, single image target, and multiple image target.</li>
-          </ul>
-          <div class="tags"><span class="tag">AR</span><span class="tag">Vuforia SDK</span><span class="tag">College Project</span><span class="tag">AR Applications &amp; Games</span></div>
-          <a class="link" href="https://youtu.be/H-EhHDOIrtw" target="_blank" rel="noopener noreferrer">View project <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-        <div class="project__media">
-            <button type="button" class="shot" data-src="Images/image_10.webp" data-type="image" aria-label="View AR Applications screenshot"><img src="Images/image_10.webp" alt="AR Applications screenshot" loading="lazy" decoding="async"></button>
-            <button type="button" class="shot shot--video" data-src="Images/video_5.mp4" data-type="video" aria-label="Play AR Applications clip"><video src="Images/preview_video_5.mp4" poster="Images/poster_video_5.jpg" muted loop
-            playsinline preload="none"></video></button>
-            <button type="button" class="shot" data-src="Images/image_2.webp" data-type="image" aria-label="View AR Applications screenshot"><img src="Images/image_2.webp" alt="AR Applications screenshot" loading="lazy" decoding="async"></button>
-        </div>
-      </article>
-      <article class="project reveal" id="project-6">
-        <div class="project__meta">
-          <p class="project__index label">06</p>
-          <h2>Saloon Shooter</h2>
-          <p>A FPS game where the player is a gunslinger who is on a quest to prove his talents and challenge people. These challenges take place at bars where all the gunslingers participated to win, and the player has to beat the other gunslingers&#x27; top score. The task is straightforward: within the allotted time, the player must fire at the bottles they have set.</p>
-          <div class="tags"><span class="tag">3D Shooter</span><span class="tag">Game Designer</span><span class="tag">Collaboration</span><span class="tag">PC</span></div>
-          <a class="link" href="https://youtu.be/8Zizvq3a8FE" target="_blank" rel="noopener noreferrer">View project <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-        <div class="project__media">
-            <button type="button" class="shot" data-src="Images/image_41.webp" data-type="image" aria-label="View Saloon Shooter screenshot"><img src="Images/image_41.webp" alt="Saloon Shooter screenshot" loading="lazy" decoding="async"></button>
-            <button type="button" class="shot shot--video" data-src="Images/video_2.mp4" data-type="video" aria-label="Play Saloon Shooter clip"><video src="Images/preview_video_2.mp4" poster="Images/poster_video_2.jpg" muted loop
-            playsinline preload="none"></video></button>
-            <button type="button" class="shot" data-src="Images/image_45.webp" data-type="image" aria-label="View Saloon Shooter screenshot"><img src="Images/image_45.webp" alt="Saloon Shooter screenshot" loading="lazy" decoding="async"></button>
-        </div>
-      </article>
-      <article class="project reveal" id="project-7">
-        <div class="project__meta">
-          <p class="project__index label">07</p>
-          <h2>Treasure Hunt</h2>
-          <p>In this first-person open-world game, the player takes on the role of a treasure hunter who must search the map for all of the treasures scattered throughout it. The game is completed once the player has discovered all of the treasures hidden throughout the map.</p>
-          <div class="tags"><span class="tag">Adventure</span><span class="tag">Gameplay Programmer</span><span class="tag">Collaboration</span><span class="tag">PC</span></div>
-          <a class="link" href="https://youtu.be/BYWT3ecsvRQ" target="_blank" rel="noopener noreferrer">View project <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-        <div class="project__media">
-            <button type="button" class="shot" data-src="Images/image_59.webp" data-type="image" aria-label="View Treasure Hunt screenshot"><img src="Images/image_59.webp" alt="Treasure Hunt screenshot" loading="lazy" decoding="async"></button>
-            <button type="button" class="shot shot--video" data-src="Images/video_1.mp4" data-type="video" aria-label="Play Treasure Hunt clip"><video src="Images/preview_video_1.mp4" poster="Images/poster_video_1.jpg" muted loop
-            playsinline preload="none"></video></button>
-            <button type="button" class="shot" data-src="Images/image_61.webp" data-type="image" aria-label="View Treasure Hunt screenshot"><img src="Images/image_61.webp" alt="Treasure Hunt screenshot" loading="lazy" decoding="async"></button>
-        </div>
-      </article>
-      <article class="project reveal" id="project-8">
-        <div class="project__meta">
-          <p class="project__index label">08</p>
-          <h2>Mars Survivor</h2>
-          <p>First-person open-world game, this game set in 2050, the player character is an astronaut on a mission to mine valuable resources on Mars. After a crash landing, they must survive the harsh environment by managing oxygen, finding water, and scavenging for resources. The player character must mine for resources to craft tools and equipment while exploring dangerous underground caves. The goal is to survive and complete the mission to collect enough resources to make the effort worthwhile.</p>
-          <div class="tags"><span class="tag">Sci-fi Adventure</span><span class="tag">Game Design &amp; Programmer</span><span class="tag">Collaboration</span><span class="tag">PC</span></div>
-          <a class="link" href="https://youtu.be/c-n0HC73Js4" target="_blank" rel="noopener noreferrer">View project <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-        <div class="project__media">
-            <button type="button" class="shot" data-src="Images/image_26.png" data-type="image" aria-label="View Mars Survivor screenshot"><img src="Images/image_26.png" alt="Mars Survivor screenshot" loading="lazy" decoding="async"></button>
-            <button type="button" class="shot shot--video" data-src="Images/video_7.mp4" data-type="video" aria-label="Play Mars Survivor clip"><video src="Images/preview_video_7.mp4" poster="Images/poster_video_7.jpg" muted loop
-            playsinline preload="none"></video></button>
-            <button type="button" class="shot" data-src="Images/image_29.webp" data-type="image" aria-label="View Mars Survivor screenshot"><img src="Images/image_29.webp" alt="Mars Survivor screenshot" loading="lazy" decoding="async"></button>
-        </div>
-      </article>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <span>&copy; <span id="year">2026</span> Sujal Ramesh</span>
-      <span>Bengaluru, India</span>
-    </div>
-  </footer>
-
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Media viewer">
-    <button type="button" class="close" id="lightboxClose" aria-label="Close viewer">&times;</button>
-    <img id="lightboxImg" alt="" hidden>
-    <video id="lightboxVideo" controls playsinline hidden></video>
-
-    <div class="zoombar" id="zoomBar" hidden>
-      <button type="button" class="zoombar__btn" id="zoomOut" aria-label="Zoom out">&minus;</button>
-      <button type="button" class="zoombar__btn zoombar__level" id="zoomReset" aria-label="Reset zoom">100%</button>
-      <button type="button" class="zoombar__btn" id="zoomIn" aria-label="Zoom in">+</button>
-    </div>
-  </div>
-
-  <!-- Fails loudly. A module that throws on import takes the whole
-       graph down silently: reveals never fire, so the page renders as
-       invisible text with no console open to explain it. This makes
-       that state self-reporting, and reveals the content anyway so the
-       page is still readable when JS dies. -->
-  <script>
-    (function () {
-      var shown = false
-      function report(msg) {
-        if (shown) return
-        shown = true
-        document.documentElement.classList.add('js-failed')
-        // Visitors get the readable fallback, never a red debug bar.
-        if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) return
-        var b = document.createElement('div')
-        b.setAttribute('role', 'alert')
-        b.style.cssText =
-          'position:fixed;left:0;right:0;bottom:0;z-index:9999;padding:10px 14px;' +
-          'font:12px/1.5 ui-monospace,Consolas,monospace;background:#3a0d0d;color:#ffd9d4;' +
-          'border-top:1px solid #ff6b5a;white-space:pre-wrap;word-break:break-word'
-        b.textContent =
-          'Script failed — ' + msg +
-          '\n\nHard-reload (Ctrl+Shift+R). If it persists, this is the real error.'
-        document.body.appendChild(b)
-      }
-      addEventListener('error', function (e) {
-        if (e.message) report(e.message + (e.filename ? '  @ ' + e.filename.split('/').pop() : ''))
-      }, true)
-      addEventListener('unhandledrejection', function (e) {
-        report(String((e.reason && e.reason.message) || e.reason))
-      })
-    })()
-  </script>
-
-  <script type="module" src="./assets/js/main.js?v=8"></script>
+<body><div class="light"></div>
+<div class="w"><header class="top"><a href="index.html"><b>sujal ramesh</b></a><nav><a href="index.html#games">games</a><a href="projects.html" aria-current="page">projects</a><a href="portfolio.html">gallery</a><a href="https://drive.google.com/file/d/1MkevrUhK9BrIV1J8NdFftmxfhc38uF57/view?usp=sharing" target="_blank" rel="noopener noreferrer">résumé</a></nav></header>
+<section class="phero"><span class="hd">the long version</span><h1>Projects</h1><p>Every game I've worked on, what I built in each and what I learned. Click any picture or clip to see it big.</p></section>
+<section class="plist">
+<h3 class="grp">Browser games · built solo</h3>
+<article class="proj rv" id="">
+ <div class="ptext"><span class="pnum">01</span><h2>LOOPBREAKER</h2><p class="pdesc">A wave-based arena action game. Hold the line against robots that adapt to how you play.</p>
+  <ul class="points"><li>Robots raise the threat when you play well: veteran saves, strong builds and flawless waves all push it up</li><li>Smarter AI that attacks together, predicts your movement and cuts off your escape</li><li>A wave rhythm of build-up, a boss spike every five waves, then a breather</li><li>Tiered ultimates earned from damage and kills, taught in play</li></ul>
+  <div class="ptags"><span>Unity</span><span>Browser</span><span>Action</span><span>Solo</span></div>
+  <a class="plink" href="https://sujal-hiro.itch.io/loopbreaker" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a></div>
+ <div class="pmedia"><a class="big" href="Images/itch_loopbreaker_1.webp" data-media="image" data-title="LOOPBREAKER"><img src="Images/itch_loopbreaker_1.webp" alt="LOOPBREAKER" loading="lazy" decoding="async"></a><div class="thumbs"><a class="th" href="Images/itch_loopbreaker_2.webp" data-media="image" data-title="LOOPBREAKER"><img src="Images/itch_loopbreaker_2.webp" alt="LOOPBREAKER" loading="lazy" decoding="async"></a></div></div>
+</article>
+<article class="proj rv" id="">
+ <div class="ptext"><span class="pnum">02</span><h2>Light the Core</h2><p class="pdesc">A light-routing puzzle game. Bend a beam of light through sectors of rooms in as few moves as you can.</p>
+  <ul class="points"><li>Sectors of hand-built levels, each with a move par and marks to earn</li><li>Undo, reset and hints so players can experiment freely</li><li>Plays in the browser on desktop and in portrait on phones</li></ul>
+  <div class="ptags"><span>Unity</span><span>Browser</span><span>Puzzle</span><span>Solo</span></div>
+  <a class="plink" href="https://sujal-hiro.itch.io/light-the-core" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a></div>
+ <div class="pmedia"><a class="big" href="Images/itch_lightcore_4.webp" data-media="image" data-title="Light the Core"><img src="Images/itch_lightcore_4.webp" alt="Light the Core" loading="lazy" decoding="async"></a><div class="thumbs"><a class="th" href="Images/itch_lightcore_5.webp" data-media="image" data-title="Light the Core"><img src="Images/itch_lightcore_5.webp" alt="Light the Core" loading="lazy" decoding="async"></a></div></div>
+</article>
+<article class="proj rv" id="">
+ <div class="ptext"><span class="pnum">03</span><h2>Purffect Bedtime</h2><p class="pdesc">A cosy puzzle game about luring a very lazy cat to bed.</p>
+  <ul class="points"><li>Level-by-level puzzles with names like "Slippery Kitchen", "Yarn Again?" and "Bedtime at Last"</li><li>Readable top-down rooms built around one simple goal</li></ul>
+  <div class="ptags"><span>Unity</span><span>Browser</span><span>Puzzle</span><span>Solo</span></div>
+  <a class="plink" href="https://sujal-hiro.itch.io/purffect-bedtime" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a></div>
+ <div class="pmedia"><a class="big" href="Images/itch_purffect_5.webp" data-media="image" data-title="Purffect Bedtime"><img src="Images/itch_purffect_5.webp" alt="Purffect Bedtime" loading="lazy" decoding="async"></a><div class="thumbs"><a class="th" href="Images/itch_purffect_2.webp" data-media="image" data-title="Purffect Bedtime"><img src="Images/itch_purffect_2.webp" alt="Purffect Bedtime" loading="lazy" decoding="async"></a></div></div>
+</article>
+<h3 class="grp">Earlier games &amp; prototypes</h3>
+<article class="proj rv" id="project-1">
+ <div class="ptext"><span class="pnum">04</span><h2>Spin Android game</h2><p class="pdesc">2D Hyper Casual game where it includes simple player mechanics, dodgeable enemies and collectable assets. We tried implementing AI enemy to our game but unfortunately it didn&#x27;t turn out well.</p>
+  <ul class="points"><li>Utilised a variety of plugins, including LeanTween and Camera shake effects.</li><li>Particle effects were employed to enhance the game&#x27;s clarity and appearance.</li><li>There are basic gameplay elements, animations, post-processing effects, and sound effects in this game.</li><li>My friend and I under the name Steadfaststudios published the game on the PlayStore.</li></ul>
+  <div class="ptags"><span>Hyper Casual</span><span>Playstore Project</span><span>Android</span><span>Collaboration</span></div>
+  <a class="plink" href="https://play.google.com/store/apps/details?id=com.Steadfaststudios.Spin" target="_blank" rel="noopener noreferrer">View project ↗</a></div>
+ <div class="pmedia"><a class="big" href="Images/image_50.webp" data-media="image" data-title="Spin Android game"><img src="Images/image_50.webp" alt="Spin Android game" loading="lazy" decoding="async"></a><div class="thumbs"><a class="th vid" href="Images/video_9.mp4" data-media="video" data-title="Spin Android game"><video src="Images/preview_video_9.mp4" poster="Images/poster_video_9.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><a class="th" href="Images/image_52.webp" data-media="image" data-title="Spin Android game"><img src="Images/image_52.webp" alt="Spin Android game" loading="lazy" decoding="async"></a></div></div>
+</article>
+<article class="proj rv" id="project-2">
+ <div class="ptext"><span class="pnum">05</span><h2>Square Madness</h2><p class="pdesc">The game&#x27;s mechanics are straightforward; the player must avoid enemy bombs and spikes while collecting points like gold, gems, and other valuable items. I primarily worked on the UI Design, sprites, and animations for it. The first game created in Unity and released on the PlayStore was this one. I gained a better understanding of UI and asset creation thanks to this game.</p>
+  <ul class="points"><li>Starting with this game and uploading it to the play store was done completely without any prior game development knowledge.</li><li>As a UI and game designer, I gained a lot of experience and knowledge about tools that are utilised in Unity.</li><li>While developing this game, I learnt how to use prefabs effectively and learned about different sprites, sprite sheets, the UI canvas, scene management, build settings, and player preferences. In-game Unity advertisements.</li></ul>
+  <div class="ptags"><span>First Game</span><span>Collaboration</span><span>2D Casual Game</span><span>Android</span></div>
+  <a class="plink" href="https://play.google.com/store/apps/details?id=com.IdeekayStudios.SqaureMadness" target="_blank" rel="noopener noreferrer">View project ↗</a></div>
+ <div class="pmedia"><a class="big" href="Images/image_9.webp" data-media="image" data-title="Square Madness"><img src="Images/image_9.webp" alt="Square Madness" loading="lazy" decoding="async"></a><div class="thumbs"><a class="th vid" href="Images/video_4.mp4" data-media="video" data-title="Square Madness"><video src="Images/preview_video_4.mp4" poster="Images/poster_video_4.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><a class="th" href="Images/image_56.webp" data-media="image" data-title="Square Madness"><img src="Images/image_56.webp" alt="Square Madness" loading="lazy" decoding="async"></a></div></div>
+</article>
+<article class="proj rv" id="project-3">
+ <div class="ptext"><span class="pnum">06</span><h2>It&#x27;s All About Us!</h2><p class="pdesc">It&#x27;s a cooperative local multiplayer game with a dualistic premise. As a programmer and team leader, I gained a lot of knowledge via this project. It aided in my learning more about team leadership and finishing a game within a set amount of time.</p>
+  <ul class="points"><li>Supervised a group of six people who worked on a duality-based game for the Chennai Global Game Jam.</li><li>Successfully created the game in the allotted 48 hours and uploaded it on their website.</li><li>The amount of duties I had as the team leader was excessive, yet our group was strong enough to solve many issues. We all closely collaborated on this game, faced numerous challenges, and found solutions.</li><li>With our dedication and enthusiasm for game development, we were recognised as winners at the Chennai Global Game Jam.</li><li>For desktop platforms like Windows 10/10.1/11, Mac OS, etc.</li></ul>
+  <div class="ptags"><span>Chennai Global Game Jam Winners - 2022</span><span>Local Multiplayer</span><span>Duality Theme</span><span>Team Lead</span><span>PC</span></div>
+  <a class="plink" href="https://youtu.be/8jC3e6yOQYM" target="_blank" rel="noopener noreferrer">View project ↗</a></div>
+ <div class="pmedia"><a class="big" href="Images/image_5.webp" data-media="image" data-title="It&#x27;s All About Us!"><img src="Images/image_5.webp" alt="It&#x27;s All About Us!" loading="lazy" decoding="async"></a><div class="thumbs"><a class="th vid" href="Images/video_8.mp4" data-media="video" data-title="It&#x27;s All About Us!"><video src="Images/preview_video_8.mp4" poster="Images/poster_video_8.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><a class="th" href="Images/image_19.webp" data-media="image" data-title="It&#x27;s All About Us!"><img src="Images/image_19.webp" alt="It&#x27;s All About Us!" loading="lazy" decoding="async"></a></div></div>
+</article>
+<article class="proj rv" id="project-4">
+ <div class="ptext"><span class="pnum">07</span><h2>Try Dodging</h2><p class="pdesc">A hyper-casual game with an endless run that was created using the Build Box game engine. It requires the player to gather points. While creating this game, I gained a lot of knowledge and experiences with how nodes can be implemented in games.</p>
+  
+  <div class="ptags"><span>BuildBox Engine</span><span>3D Hyper Casual</span><span>Solo Project</span><span>Fast Paced</span></div>
+  <a class="plink" href="https://youtu.be/I-VNEEGx-AY" target="_blank" rel="noopener noreferrer">View project ↗</a></div>
+ <div class="pmedia"><a class="big" href="Images/image_44.webp" data-media="image" data-title="Try Dodging"><img src="Images/image_44.webp" alt="Try Dodging" loading="lazy" decoding="async"></a><div class="thumbs"><a class="th vid" href="Images/video_3.mp4" data-media="video" data-title="Try Dodging"><video src="Images/preview_video_3.mp4" poster="Images/poster_video_3.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><a class="th" href="Images/image_67.png" data-media="image" data-title="Try Dodging"><img src="Images/image_67.png" alt="Try Dodging" loading="lazy" decoding="async"></a></div></div>
+</article>
+<article class="proj rv" id="project-5">
+ <div class="ptext"><span class="pnum">08</span><h2>AR Applications</h2><p class="pdesc">The first AR project was completed utilising the Unity Engine and its AR, XR, and Vuforia SDK plugins. It&#x27;s an AR-based game that makes use of the camera on gadgets like mobile phones and webcams. This game is designed for Android smartphones. To play, simply position the camera on the device and press the start button. Balloons will then keep dropping from the top,</p>
+  <ul class="points"><li>Vuforia SDKs were mostly used with Image targets, and work was done with single-level, multiple-level, and other ITs.</li><li>In Unity, I worked on AR buttons, and I utilised this to make a piano project.</li><li>Vuforia was used in numerous projects, including the solar system project, the piano, single image target, and multiple image target.</li></ul>
+  <div class="ptags"><span>AR</span><span>Vuforia SDK</span><span>College Project</span><span>AR Applications &amp; Games</span></div>
+  <a class="plink" href="https://youtu.be/H-EhHDOIrtw" target="_blank" rel="noopener noreferrer">View project ↗</a></div>
+ <div class="pmedia"><a class="big" href="Images/image_10.webp" data-media="image" data-title="AR Applications"><img src="Images/image_10.webp" alt="AR Applications" loading="lazy" decoding="async"></a><div class="thumbs"><a class="th vid" href="Images/video_5.mp4" data-media="video" data-title="AR Applications"><video src="Images/preview_video_5.mp4" poster="Images/poster_video_5.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><a class="th" href="Images/image_2.webp" data-media="image" data-title="AR Applications"><img src="Images/image_2.webp" alt="AR Applications" loading="lazy" decoding="async"></a></div></div>
+</article>
+<article class="proj rv" id="project-6">
+ <div class="ptext"><span class="pnum">09</span><h2>Saloon Shooter</h2><p class="pdesc">A FPS game where the player is a gunslinger who is on a quest to prove his talents and challenge people. These challenges take place at bars where all the gunslingers participated to win, and the player has to beat the other gunslingers&#x27; top score. The task is straightforward: within the allotted time, the player must fire at the bottles they have set.</p>
+  
+  <div class="ptags"><span>3D Shooter</span><span>Game Designer</span><span>Collaboration</span><span>PC</span></div>
+  <a class="plink" href="https://youtu.be/8Zizvq3a8FE" target="_blank" rel="noopener noreferrer">View project ↗</a></div>
+ <div class="pmedia"><a class="big" href="Images/image_41.webp" data-media="image" data-title="Saloon Shooter"><img src="Images/image_41.webp" alt="Saloon Shooter" loading="lazy" decoding="async"></a><div class="thumbs"><a class="th vid" href="Images/video_2.mp4" data-media="video" data-title="Saloon Shooter"><video src="Images/preview_video_2.mp4" poster="Images/poster_video_2.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><a class="th" href="Images/image_45.webp" data-media="image" data-title="Saloon Shooter"><img src="Images/image_45.webp" alt="Saloon Shooter" loading="lazy" decoding="async"></a></div></div>
+</article>
+<article class="proj rv" id="project-7">
+ <div class="ptext"><span class="pnum">10</span><h2>Treasure Hunt</h2><p class="pdesc">In this first-person open-world game, the player takes on the role of a treasure hunter who must search the map for all of the treasures scattered throughout it. The game is completed once the player has discovered all of the treasures hidden throughout the map.</p>
+  
+  <div class="ptags"><span>Adventure</span><span>Gameplay Programmer</span><span>Collaboration</span><span>PC</span></div>
+  <a class="plink" href="https://youtu.be/BYWT3ecsvRQ" target="_blank" rel="noopener noreferrer">View project ↗</a></div>
+ <div class="pmedia"><a class="big" href="Images/image_59.webp" data-media="image" data-title="Treasure Hunt"><img src="Images/image_59.webp" alt="Treasure Hunt" loading="lazy" decoding="async"></a><div class="thumbs"><a class="th vid" href="Images/video_1.mp4" data-media="video" data-title="Treasure Hunt"><video src="Images/preview_video_1.mp4" poster="Images/poster_video_1.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><a class="th" href="Images/image_61.webp" data-media="image" data-title="Treasure Hunt"><img src="Images/image_61.webp" alt="Treasure Hunt" loading="lazy" decoding="async"></a></div></div>
+</article>
+<article class="proj rv" id="project-8">
+ <div class="ptext"><span class="pnum">11</span><h2>Mars Survivor</h2><p class="pdesc">First-person open-world game, this game set in 2050, the player character is an astronaut on a mission to mine valuable resources on Mars. After a crash landing, they must survive the harsh environment by managing oxygen, finding water, and scavenging for resources. The player character must mine for resources to craft tools and equipment while exploring dangerous underground caves. The goal is to survive and complete the mission to collect enough resources to make the effort worthwhile.</p>
+  
+  <div class="ptags"><span>Sci-fi Adventure</span><span>Game Design &amp; Programmer</span><span>Collaboration</span><span>PC</span></div>
+  <a class="plink" href="https://youtu.be/c-n0HC73Js4" target="_blank" rel="noopener noreferrer">View project ↗</a></div>
+ <div class="pmedia"><a class="big" href="Images/image_26.png" data-media="image" data-title="Mars Survivor"><img src="Images/image_26.png" alt="Mars Survivor" loading="lazy" decoding="async"></a><div class="thumbs"><a class="th vid" href="Images/video_7.mp4" data-media="video" data-title="Mars Survivor"><video src="Images/preview_video_7.mp4" poster="Images/poster_video_7.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><a class="th" href="Images/image_29.webp" data-media="image" data-title="Mars Survivor"><img src="Images/image_29.webp" alt="Mars Survivor" loading="lazy" decoding="async"></a></div></div>
+</article>
+</section>
+<section class="bye"><span class="hd">so…</span><h2>say hi</h2><a class="mail" href="mailto:iam.sujalramesh@gmail.com">iam.sujalramesh@gmail.com</a>
+<div class="btns"><a class="p" href="https://drive.google.com/file/d/1MkevrUhK9BrIV1J8NdFftmxfhc38uF57/view?usp=sharing" target="_blank" rel="noopener noreferrer">résumé</a><a href="https://www.linkedin.com/in/sujalramesh/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://sujal-hiro.itch.io" target="_blank" rel="noopener noreferrer">itch.io ↗</a><a href="https://github.com/Sujal-Hiro" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></section>
+<footer><span>© 2026 Sujal Ramesh · Bengaluru</span><span>made by hand, pinned with care</span></footer>
+</div>
+<dialog class="viewer" id="viewer" aria-label="Media viewer"><button type="button" class="vclose" id="vclose" aria-label="Close">×</button><p class="vtitle" id="vtitle"></p><div class="vbox" id="vbox"></div></dialog>
+<script type="module" src="./assets/js/pages.js?v=9"></script>
 </body>
-
 </html>
