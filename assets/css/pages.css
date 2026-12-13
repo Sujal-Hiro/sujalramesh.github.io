@@ -42,3 +42,4 @@
 .gimg.vid video{aspect-ratio:16/9}
 .gt figcaption{font-size:13.5px;color:var(--dim);margin-top:8px}
 .gt figcaption b{color:var(--ink2);font-weight:500}
+.pmedia .th.wide{grid-column:1/-1;aspect-ratio:1920/500}
