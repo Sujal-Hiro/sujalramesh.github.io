@@ -194,3 +194,53 @@ section.s .card p{line-height:1.6}
 html,body{overflow-x:hidden;overflow-x:clip;overscroll-behavior-x:none}
 body{touch-action:pan-y pinch-zoom}
 .wall{touch-action:pan-x pan-y;overscroll-behavior-x:contain}
+
+/* ambient asteroids + sticky note swap */
+.rock,.spark{position:absolute;left:0;bottom:11px;width:3px;height:3px;pointer-events:none;z-index:3}
+.rock{box-shadow:var(--px)}
+.spark{background:var(--acc);border-radius:1px}
+.note.respawn.swap{animation:noteswap .45s cubic-bezier(.3,1.5,.5,1)}
+@keyframes noteswap{0%{transform:rotate(-4deg) scale(.92);opacity:.4}100%{transform:rotate(-4deg) scale(1);opacity:1}}
+#guy:focus-visible{outline:2px solid var(--acc);outline-offset:6px;border-radius:4px}
+
+/* secret endless runner */
+.runner{border:0;padding:0;background:#0c0b0a;color:var(--ink);width:min(820px,94vw);border-radius:16px;box-shadow:0 0 0 1px var(--line),0 40px 80px rgba(0,0,0,.6);margin:auto}
+.runner::backdrop{background:rgba(8,7,6,.85);backdrop-filter:blur(4px)}
+.rhead{display:flex;align-items:center;gap:16px;padding:12px 14px 10px 18px;border-bottom:1px solid var(--line)}
+.rtitle{font:26px 'Nanum Pen Script',cursive;color:var(--acc)}
+.rstats{margin-left:auto;font-size:14px;color:var(--dim)}
+.rstats b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+.runner .rclose{position:static;width:40px;height:40px;font-size:22px}
+.runner canvas{display:block;width:100%;height:auto;touch-action:none;cursor:pointer}
+.rhint{font-size:13.5px;color:var(--dim);text-align:center;padding:10px 14px 14px}
+@media (prefers-reduced-motion:reduce){.note.respawn.swap{animation:none}}
+
+/* Space Invaders: HUD inside the screen, like a real game */
+.gscr{position:relative}
+.ghud{position:absolute;left:0;right:0;top:0;display:flex;align-items:flex-start;gap:clamp(14px,3vw,34px);padding:clamp(10px,2vw,16px) clamp(12px,2.4vw,20px) 26px;background:linear-gradient(rgba(10,9,8,.85),rgba(10,9,8,0));pointer-events:none;z-index:2}
+.ghud .hs{display:flex;flex-direction:column;line-height:1.1}
+.ghud .k{font:500 10.5px 'Work Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.ghud b{font:500 clamp(18px,2.6vw,26px)/1.15 'Work Sans';color:var(--ink);font-variant-numeric:tabular-nums;text-shadow:0 0 14px rgba(226,196,147,.35)}
+.ghud .hl{margin-left:auto}
+.ghud .hl b,.ghud .heart{color:#e2a07a}
+.ghud .hb{text-align:right}
+.ghud .hb b{color:var(--acc)}
+.gfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 14px;border-top:1px solid var(--line);font-size:13.5px;color:var(--dim)}
+.gfoot .gact{display:flex;gap:8px;margin-left:auto}
+.ghint{z-index:1}
+
+/* secret runner, inline on the ground strip */
+.ground{transition:height .38s cubic-bezier(.2,.8,.2,1)}
+.ground.playing{height:240px}
+.rplay{position:absolute;inset:0;display:none;outline:none;border-radius:12px}
+.ground.playing .rplay{display:block}
+.ground.playing:before,.ground.playing .note.respawn,.ground.playing .hint{opacity:0;pointer-events:none}
+.ground .note.respawn,.ground .hint{transition:opacity .3s}
+.rplay canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:pointer}
+.rhud{position:absolute;left:0;top:8px;display:flex;gap:18px;align-items:baseline;font-size:13px;color:var(--dim);pointer-events:none}
+.rhud b{font:500 22px 'Work Sans';color:var(--ink);font-variant-numeric:tabular-nums;margin-left:4px}
+.rhud .rb{color:var(--acc)}
+.rlab{font:24px 'Nanum Pen Script',cursive;color:var(--acc)}
+.rx{position:absolute;right:0;top:4px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#141210;color:var(--ink);font-size:22px;cursor:pointer}
+.rtip{position:absolute;left:0;bottom:2px;font-size:12.5px;color:var(--dim);pointer-events:none}
+.rplay:focus-visible{box-shadow:0 0 0 2px var(--acc)}
