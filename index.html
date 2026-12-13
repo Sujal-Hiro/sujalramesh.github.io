@@ -1,522 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Sujal Ramesh | Game Developer</title>
-  <meta name="description" content="Unity developer in Bengaluru building games and interactive experiences. Shipped titles, prototypes, tools and design work." />
+  <meta name="description" content="Sujal Ramesh, game developer in Bengaluru. Unity, gameplay, shaders, tools and performance. Browser games you can play." />
   <meta name="author" content="Sujal Ramesh" />
   <link rel="canonical" href="https://sujal-hiro.github.io/sujalramesh.github.io/" />
-  <meta name="theme-color" content="#050706" />
+  <meta name="theme-color" content="#0f0e0d" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sujal-hiro.github.io/sujalramesh.github.io/" />
   <meta property="og:title" content="Sujal Ramesh | Game Developer" />
-  <meta property="og:description" content="Unity developer in Bengaluru building games and interactive experiences." />
+  <meta property="og:description" content="Hi, I'm Sujal. I make games. Most of them you can play." />
   <meta property="og:image" content="https://sujal-hiro.github.io/sujalramesh.github.io/Images/og-cover.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sujal Ramesh | Game Developer" />
-  <meta name="twitter:description" content="Unity developer in Bengaluru building games and interactive experiences." />
-  <meta name="twitter:image" content="https://sujal-hiro.github.io/sujalramesh.github.io/Images/og-cover.jpg" />
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="./assets/css/tokens.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/base.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/layout.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/components.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/effects.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/games.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/pages.css?v=7" />
-  <!-- motion.css last: every preference query lives there and must win -->
-  <link rel="stylesheet" href="./assets/css/motion.css?v=7" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Nanum+Pen+Script&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/home.css?v=9" />
   <link rel="shortcut icon" type="image/png" href="Images/Icon-Website.png">
-
-  <!-- Only index.html carries the 3D object, so only index.html pays. -->
-  <link rel="modulepreload" href="./assets/lib/three/three.module.min.js" />
-  <link rel="modulepreload" href="./assets/lib/three/three.core.min.js" />
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "./assets/lib/three/three.module.min.js"
-      }
-    }
-  </script>
 </head>
+<body><div class="light"></div>
+<div class="w">
+<header class="top"><b>sujal ramesh</b><nav><a href="#games">games</a><a href="#about">about</a><a href="https://drive.google.com/file/d/1MkevrUhK9BrIV1J8NdFftmxfhc38uF57/view?usp=sharing" target="_blank" rel="noopener noreferrer">résumé</a></nav></header>
 
-<body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header" id="siteHeader">
-    <div class="wrap">
-      <a href="#top" class="brand"><b>Sujal Ramesh</b> <span>Game Developer</span></a>
-
-      <nav class="nav" id="nav">
-        <a href="#work">Work</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#play">Play</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <button type="button" class="icon-btn nav-toggle" id="navBtn" aria-label="Toggle menu"
-        aria-expanded="false" aria-controls="nav">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-          stroke-linecap="round" aria-hidden="true">
-          <path d="M3 7h18M3 17h18" />
-        </svg>
-      </button>
-    </div>
-  </header>
-
-  <main id="main">
-
-    <section class="hero">
-      <div class="wrap">
-        <div class="hero__text">
-          <p class="eyebrow reveal">Open to new roles &amp; collaborations</p>
-
-          <h1 class="reveal">
-            <span class="line-mask"><span style="--l:0">Sujal</span></span>
-            <span class="line-mask"><span style="--l:1"><em>Ramesh</em></span></span>
-          </h1>
-
-          <p class="hero__role reveal">
-            <span class="word" id="role">Unity Developer</span>
-            <span class="sep" aria-hidden="true">&mdash;</span>
-            <span>Bengaluru, India</span>
-          </p>
-
-          <p class="hero__bio reveal">
-            I've been playing games since before I realised someone had to build them. Now I'm the one building
-            them: turning ideas into mechanics, mechanics into prototypes, and prototypes into games people
-            actually play. B.Sc. in Game Development, now shipping in the industry.
-          </p>
-
-          <div class="actions reveal">
-            <a class="btn btn-primary" href="https://drive.google.com/file/d/1MkevrUhK9BrIV1J8NdFftmxfhc38uF57/view?usp=sharing" target="_blank" rel="noopener noreferrer">R&eacute;sum&eacute;</a>
-            <a class="link" href="https://www.linkedin.com/in/sujalramesh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a class="link" href="mailto:iam.sujalramesh@gmail.com">Email</a>
-          </div>
-        </div>
-
-        <!-- One object, lit properly. Removed by main.js when the
-             capability gates fail, leaving the plotted contour. -->
-        <div class="hero__object">
-          <canvas class="hero__gl" id="heroGl" aria-hidden="true"></canvas>
-          <p class="hero__caption label">Gamepad &middot; CC0 &middot; Poly Haven</p>
-        </div>
-      </div>
-    </section>
-
-    <div class="process">
-      <ol class="wrap">
-        <li><b>01</b> Idea</li>
-        <li><b>02</b> Design</li>
-        <li><b>03</b> Develop</li>
-        <li><b>04</b> Test</li>
-        <li><b>05</b> Play</li>
-      </ol>
-    </div>
-
-    <section class="section" id="work">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <span class="label section-head__index">01 &mdash; Work</span>
-            <h2>Selected work</h2>
-          </div>
-          <p>Eight shipped games and prototypes, from Play Store releases to a game-jam win. Each one taught me
-            something I still use.</p>
-        </div>
-
-        <div class="index reveal">
-          <a class="index__row" href="projects.html#project-1">
-            <span class="index__n">01</span>
-            <span class="index__title">Spin</span>
-            <span class="index__desc">2D hyper-casual evasion game. Co-designed and programmed the player
-              mechanics and an experimental enemy AI. Published on Google Play.
-              <span class="index__tags tags"><span class="tag">Unity</span><span class="tag">Android</span><span class="tag">Play Store</span></span>
-            </span>
-            <svg class="index__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-
-          <a class="index__row" href="projects.html#project-2">
-            <span class="index__n">02</span>
-            <span class="index__title">Square Madness</span>
-            <span class="index__desc">2D arcade game taken end to end: UI design, sprite management, scene
-              transitions, PlayerPrefs and Unity Ads monetisation.
-              <span class="index__tags tags"><span class="tag">Unity</span><span class="tag">Android</span><span class="tag">Monetisation</span></span>
-            </span>
-            <svg class="index__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-
-          <a class="index__row" href="projects.html#project-3">
-            <span class="index__n">03</span>
-            <span class="index__title">It&#x27;s All About Us!</span>
-            <span class="index__desc">Co-operative local multiplayer built around a duality theme. Winner at
-              Chennai Global Game Jam 2022, where I led a team of six.
-              <span class="index__tags tags"><span class="tag">Game Jam</span><span class="tag">Winner</span><span class="tag">Team Lead</span></span>
-            </span>
-            <svg class="index__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-
-          <a class="index__row" href="projects.html#project-7">
-            <span class="index__n">04</span>
-            <span class="index__title">Treasure Hunt</span>
-            <span class="index__desc">Open-world exploration title. Built the interactive game logic, audio
-              integration and the full user interface.
-              <span class="index__tags tags"><span class="tag">Unity</span><span class="tag">PC</span><span class="tag">Open World</span></span>
-            </span>
-            <svg class="index__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-
-          <a class="index__row" href="projects.html#project-5">
-            <span class="index__n">05</span>
-            <span class="index__title">AR Applications</span>
-            <span class="index__desc">Interactive AR built on Unity and the Vuforia SDK: a Balloon Shooter and a
-              playable AR Piano, using multi-image targets and virtual buttons.
-              <span class="index__tags tags"><span class="tag">Vuforia</span><span class="tag">AR</span><span class="tag">Unity</span></span>
-            </span>
-            <svg class="index__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-
-          <a class="index__row" href="projects.html#project-8">
-            <span class="index__n">06</span>
-            <span class="index__title">Mars Survivor</span>
-            <span class="index__desc">Resource-management survival game. Built the object collection systems,
-              dynamic crystal spawners and core gameplay loop, and designed the UI and narrative.
-              <span class="index__tags tags"><span class="tag">Unity</span><span class="tag">PC</span><span class="tag">Systems</span></span>
-            </span>
-            <svg class="index__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </div>
-
-        <p style="margin-top:2.5rem"><a class="link" href="projects.html">All eight projects
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-      </div>
-    </section>
-
-    <section class="section" id="gallery">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <span class="label section-head__index">02 &mdash; Gallery</span>
-            <h2>Screens &amp; frames</h2>
-          </div>
-          <p>Screenshots, gameplay clips and Photoshop work. Click any frame to open it full size.</p>
-        </div>
-
-        <div class="media-grid">
-          <button type="button" class="tile reveal" data-src="Images/image_35.webp" data-type="image"
-            aria-label="View Portals, Photoshop">
-            <span class="tile__frame"><img src="Images/image_35.webp" alt="" loading="lazy" decoding="async"></span>
-            <span class="tile__cap">Portals <span class="label">Photoshop</span></span>
-          </button>
-
-          <button type="button" class="tile reveal" data-src="Images/video_1.mp4" data-type="video"
-            aria-label="View Treasure Hunt, Gameplay">
-            <span class="tile__frame"><video src="Images/preview_video_1.mp4" poster="Images/poster_video_1.jpg" muted loop
-              playsinline preload="none" aria-hidden="true"></video></span>
-            <span class="tile__cap">Treasure Hunt <span class="label">Gameplay</span></span>
-          </button>
-
-          <button type="button" class="tile reveal" data-src="Images/image_28.webp" data-type="image"
-            aria-label="View Mars Survivor, Screenshot">
-            <span class="tile__frame"><img src="Images/image_28.webp" alt="" loading="lazy" decoding="async"></span>
-            <span class="tile__cap">Mars Survivor <span class="label">Screenshot</span></span>
-          </button>
-
-          <button type="button" class="tile reveal" data-src="Images/image_69.webp" data-type="image"
-            aria-label="View Car Manipulation, Photoshop">
-            <span class="tile__frame"><img src="Images/image_69.webp" alt="" loading="lazy" decoding="async"></span>
-            <span class="tile__cap">Car Manipulation <span class="label">Photoshop</span></span>
-          </button>
-
-          <button type="button" class="tile reveal" data-src="Images/video_2.mp4" data-type="video"
-            aria-label="View Saloon Shooter, Gameplay">
-            <span class="tile__frame"><video src="Images/preview_video_2.mp4" poster="Images/poster_video_2.jpg" muted loop
-              playsinline preload="none" aria-hidden="true"></video></span>
-            <span class="tile__cap">Saloon Shooter <span class="label">Gameplay</span></span>
-          </button>
-
-          <button type="button" class="tile reveal" data-src="Images/image_21.webp" data-type="image"
-            aria-label="View Portal 2.0, Photoshop">
-            <span class="tile__frame"><img src="Images/image_21.webp" alt="" loading="lazy" decoding="async"></span>
-            <span class="tile__cap">Portal 2.0 <span class="label">Photoshop</span></span>
-          </button>
-
-          <button type="button" class="tile reveal" data-src="Images/image_36.webp" data-type="image"
-            aria-label="View TopG Car Madness, Screenshot">
-            <span class="tile__frame"><img src="Images/image_36.webp" alt="" loading="lazy" decoding="async"></span>
-            <span class="tile__cap">TopG Car Madness <span class="label">Screenshot</span></span>
-          </button>
-
-          <button type="button" class="tile reveal" data-src="Images/video_10.mp4" data-type="video"
-            aria-label="View Isometric Game, Gameplay">
-            <span class="tile__frame"><video src="Images/preview_video_10.mp4" poster="Images/poster_video_10.jpg" muted loop
-              playsinline preload="none" aria-hidden="true"></video></span>
-            <span class="tile__cap">Isometric Game <span class="label">Gameplay</span></span>
-          </button>
-
-          <button type="button" class="tile reveal" data-src="Images/image_54.webp" data-type="image"
-            aria-label="View Shang Chi, Photoshop">
-            <span class="tile__frame"><img src="Images/image_54.webp" alt="" loading="lazy" decoding="async"></span>
-            <span class="tile__cap">Shang Chi <span class="label">Photoshop</span></span>
-          </button>
-        </div>
-
-        <p style="margin-top:2.5rem"><a class="link" href="portfolio.html">Full gallery
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-      </div>
-    </section>
-
-    <section class="section" id="experience">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <span class="label section-head__index">03 &mdash; Experience</span>
-            <h2>Where I&#x27;ve worked</h2>
-          </div>
-          <p>Studios, roles and what I actually shipped in each.</p>
-        </div>
-
-        <div class="timeline reveal">
-          <article class="tl-item">
-            <p class="tl-when">Dec 2024 &mdash; Present</p>
-            <div>
-              <h3>Unity Developer</h3>
-              <p class="tl-where">The Alter Office, Bengaluru</p>
-              <p>Hold a strict 60&nbsp;FPS target on mobile through profiling, core stabilisation and efficient
-                rendering. Built the drag-and-drop interactions and game feel for card-based systems, authored
-                custom shaders and VFX alongside the 3D art team, and designed a modular architecture for in-game
-                UI carousels. Also wrote custom Unity Editor tools for the asset pipeline and integrated Unity MCP
-                testing agents to catch edge cases in QA.</p>
-            </div>
-          </article>
-
-          <article class="tl-item">
-            <p class="tl-when">Sep 2023 &mdash; Jan 2024</p>
-            <div>
-              <h3>Unity Developer</h3>
-              <p class="tl-where">SuperBolter, Bengaluru</p>
-              <p>Engineered a GLB export pipeline that dynamically resized 3D assets for high-performance AR
-                rendering. Contributed to HDRP projects and built editor tooling, including a vertex-snapping
-                feature, for precise environment building. Designed a dynamic theme generation system, ran UI
-                overhauls, and kept quality steady across distributed teams on Plastic SCM.</p>
-            </div>
-          </article>
-
-          <article class="tl-item">
-            <p class="tl-when">Jun 2023 &mdash; Sep 2023</p>
-            <div>
-              <h3>Unity Developer, Intern</h3>
-              <p class="tl-where">SuperBolter, Bengaluru</p>
-              <p>Worked with 3D technical artists to evaluate and optimise models for accurate rendering and
-                conversion into GLTF and USDZ. Configured Unity Asset Bundles to streamline the pipeline and
-                improve runtime memory allocation, with a steady focus on reproducing and resolving core defects.</p>
-            </div>
-          </article>
-
-          <article class="tl-item">
-            <p class="tl-when">2022</p>
-            <div>
-              <h3>Lead Programmer, Global Game Jam</h3>
-              <p class="tl-where">Chennai, 1st Place</p>
-              <p>Led a six-person team to build <em>It's All About Us!</em>, a duality-themed 2D co-op platformer,
-                in 48 hours, taking first place at the Chennai site of Global Game Jam 2022.</p>
-            </div>
-          </article>
-
-          <article class="tl-item">
-            <p class="tl-when">2020 &mdash; 2023</p>
-            <div>
-              <h3>B.Sc. Game Development</h3>
-              <p class="tl-where">Jain (Deemed-to-be University), Bengaluru &middot; CGPA 8.2</p>
-              <p>Engines, gameplay programming and design: the grounding behind everything above.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <span class="label section-head__index">04 &mdash; Skills</span>
-            <h2>What I reach for</h2>
-          </div>
-          <p>Day to day, in roughly the order I use them.</p>
-        </div>
-
-        <div class="skills reveal">
-          <div class="skill-row">
-            <p class="tl-when">Languages</p>
-            <ul><li>C#</li><li>C++</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          </div>
-          <div class="skill-row">
-            <p class="tl-when">Engine &amp; Graphics</p>
-            <ul><li>Unity Engine</li><li>HDRP</li><li>Shaders</li><li>VFX</li><li>Lighting &amp; Rendering</li><li>3D Math</li></ul>
-          </div>
-          <div class="skill-row">
-            <p class="tl-when">Performance</p>
-            <ul><li>Profiling</li><li>60 FPS Optimisation</li><li>Object Pooling</li><li>Asset Bundles</li><li>Memory Optimisation</li></ul>
-          </div>
-          <div class="skill-row">
-            <p class="tl-when">Tooling &amp; Pipeline</p>
-            <ul><li>Custom Editor Tools</li><li>Asset Pipeline</li><li>Design Patterns</li><li>Blender</li><li>GLB / GLTF / USDZ</li></ul>
-          </div>
-          <div class="skill-row">
-            <p class="tl-when">Gameplay &amp; Design</p>
-            <ul><li>Gameplay Systems</li><li>Game Feel</li><li>Level Design</li><li>UI Design</li><li>Prototyping</li></ul>
-          </div>
-          <div class="skill-row">
-            <p class="tl-when">Platforms</p>
-            <ul><li>Android</li><li>PC</li><li>AR (Vuforia)</li><li>Google Play Release</li><li>Unity Ads</li></ul>
-          </div>
-          <div class="skill-row">
-            <p class="tl-when">Workflow</p>
-            <ul><li>Plastic SCM</li><li>Git</li><li>GitHub</li><li>Jira</li><li>Sentry</li></ul>
-          </div>
-          <div class="skill-row">
-            <p class="tl-when">Team</p>
-            <ul><li>Team Leadership</li><li>Collaboration</li><li>Technical Docs</li><li>QA &amp; Debugging</li></ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="play">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <span class="label section-head__index">05 &mdash; Play</span>
-            <h2>Two things to play</h2>
-          </div>
-          <p>Both written from scratch for this page. Arrows or A / D to move in the first, P to pause. The gun
-            fires itself.</p>
-        </div>
-
-        <div class="game reveal">
-          <div class="game__bar">
-            <p class="game__stat">Score <b id="siScore">0</b></p>
-            <p class="game__stat">Wave <b id="siWave">1</b></p>
-            <p class="game__stat">Lives <b id="siLives">3</b></p>
-            <p class="game__stat">Best <b id="siBest">0</b></p>
-            <div class="game__actions">
-              <button type="button" class="btn btn-ghost" id="siPause" hidden>Pause</button>
-              <button type="button" class="btn btn-primary" id="siStart">Start</button>
-            </div>
-          </div>
-
-          <div class="game__screen">
-            <canvas id="siCanvas" width="960" height="540" role="img"
-              aria-label="Space Invaders playfield"></canvas>
-            <div class="game__hint" id="siHint">
-              <strong>Space Invaders</strong>
-              <span>Just steer. Clear the fleet before it reaches you.</span>
-            </div>
-          </div>
-
-          <div class="game__pad" id="siPad">
-            <button type="button" class="pad-btn" data-si="left" aria-label="Move left">&lsaquo;</button>
-            <button type="button" class="pad-btn" data-si="right" aria-label="Move right">&rsaquo;</button>
-          </div>
-        </div>
-
-        <div class="game reveal" style="margin-top:clamp(1.5rem,3vw,2.5rem)">
-          <div class="game__bar">
-            <p class="game__stat">Score <b id="gameScore">0</b></p>
-            <p class="game__stat">Time <b id="gameTime">20</b></p>
-            <p class="game__stat">Best <b id="gameBest">0</b></p>
-            <div class="game__actions">
-              <button type="button" class="btn btn-primary" id="gameStart">Start</button>
-            </div>
-          </div>
-          <div class="game__board" id="gameBoard">
-            <div class="game__hint" id="gameHint">
-              <strong>Target rush</strong>
-              <span>Twenty seconds. Click them, or Tab and hit Enter.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <div class="wrap">
-        <h2 class="reveal">Let&#x27;s build something playable.</h2>
-        <p class="reveal"><a class="contact__mail" href="mailto:iam.sujalramesh@gmail.com">iam.sujalramesh@gmail.com</a></p>
-
-        <div class="contact__meta reveal">
-          <p class="label">Bengaluru, India</p>
-          <p class="label"><a href="https://www.linkedin.com/in/sujalramesh/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-          <p class="label"><a href="https://github.com/Sujal-Hiro" target="_blank" rel="noopener noreferrer">GitHub</a></p>
-          <p class="label">Open to new roles</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <p class="label">&copy; <span id="year">2026</span> Sujal Ramesh</p>
-      <p class="label">Built from scratch &middot; No frameworks</p>
-    </div>
-  </footer>
-
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Media viewer">
-    <button type="button" class="close" id="lightboxClose" aria-label="Close viewer">&times;</button>
-    <img id="lightboxImg" alt="" hidden>
-    <video id="lightboxVideo" controls playsinline hidden></video>
-
-    <div class="zoombar" id="zoomBar" hidden>
-      <button type="button" class="zoombar__btn" id="zoomOut" aria-label="Zoom out">&minus;</button>
-      <button type="button" class="zoombar__btn zoombar__level" id="zoomReset" aria-label="Reset zoom">100%</button>
-      <button type="button" class="zoombar__btn" id="zoomIn" aria-label="Zoom in">+</button>
-    </div>
+<section class="hero">
+ <div>
+  <span class="hd" style="display:inline-block;transform:rotate(-3deg)">hello there!</span>
+  <h1>Hi, I'm Sujal.<br>I make games.</h1>
+  <p class="l">Unity developer at The Alter Office, Bengaluru. This is my wall of things I've built. Most of them you can play.</p>
+  <p class="st"><i></i>open to game dev roles</p>
+  <div class="btns"><a class="p" href="https://drive.google.com/file/d/1MkevrUhK9BrIV1J8NdFftmxfhc38uF57/view?usp=sharing" target="_blank" rel="noopener noreferrer">résumé</a><a href="#games">see my games</a><a href="#hi">say hi</a></div>
+ </div>
+ <div>
+  <div class="wall">
+   <div class="pol" style="--r:-5deg"><i class="pin"></i><div class="ph" style="background-image:url(Images/itch_loopbreaker_1.webp)"></div><span class="cap">LOOPBREAKER</span></div>
+   <div class="pol" style="--r:4deg"><i class="tape"></i><div class="ph" style="background-image:url(Images/itch_purffect_5.webp)"></div><span class="cap">the lazy cat one</span></div>
+   <div class="pol" style="--r:3deg"><i class="tape"></i><div class="ph" style="background-image:url(Images/image_28.webp)"><video muted loop playsinline preload="none" src="Images/preview_video_7.mp4"></video></div><span class="cap">Mars Survivor</span></div>
+   <div class="pol" style="--r:-4deg"><i class="pin"></i><div class="ph" style="background-image:url(Images/itch_lightcore_4.webp)"></div><span class="cap">Light the Core</span></div>
   </div>
+  <p class="swipe">swipe →</p>
+ </div>
+</section>
+<div class="ground"><div id="guy"><div class="sp"></div><div class="pop">+1 life ↻</div></div><div class="note respawn" style="background:var(--n2);--r:-4deg">gamers never die, they just respawn ↻</div><span class="hint">psst, <span class="mouse">click</span><span class="touch">tap</span> the little guy</span></div>
 
-  <!-- Fails loudly. A module that throws on import takes the whole
-       graph down silently: reveals never fire, so the page renders as
-       invisible text with no console open to explain it. This makes
-       that state self-reporting, and reveals the content anyway so the
-       page is still readable when JS dies. -->
-  <script>
-    (function () {
-      var shown = false
-      function report(msg) {
-        if (shown) return
-        shown = true
-        document.documentElement.classList.add('js-failed')
-        var b = document.createElement('div')
-        b.setAttribute('role', 'alert')
-        b.style.cssText =
-          'position:fixed;left:0;right:0;bottom:0;z-index:9999;padding:10px 14px;' +
-          'font:12px/1.5 ui-monospace,Consolas,monospace;background:#3a0d0d;color:#ffd9d4;' +
-          'border-top:1px solid #ff6b5a;white-space:pre-wrap;word-break:break-word'
-        b.textContent =
-          'Script failed — ' + msg +
-          '\n\nHard-reload (Ctrl+Shift+R). If it persists, this is the real error.'
-        document.body.appendChild(b)
-      }
-      addEventListener('error', function (e) {
-        if (e.message) report(e.message + (e.filename ? '  @ ' + e.filename.split('/').pop() : ''))
-      }, true)
-      addEventListener('unhandledrejection', function (e) {
-        report(String((e.reason && e.reason.message) || e.reason))
-      })
-    })()
-  </script>
+<section class="s" id="games">
+ <div class="sh"><h2>Things I've made</h2><span class="hd">most of these you can play ↓</span></div>
+ <div class="grid">
+  <article class="card rv"><div class="pol" style="--r:-2deg"><i class="pin"></i><div class="ph" style="background-image:url(Images/itch_loopbreaker_1.webp)"></div><span class="cap">LOOPBREAKER</span></div>
+   <h3>LOOPBREAKER <a href="https://sujal-hiro.itch.io/loopbreaker" target="_blank" rel="noopener noreferrer">play ↗</a></h3><p class="k">wave shooter · Unity · browser · solo</p><p>Hold the arena against robots that adapt to how you play. A boss every fifth wave.</p></article>
+  <article class="card rv"><div class="pol" style="--r:2deg"><i class="tape"></i><div class="ph" style="background-image:url(Images/itch_lightcore_4.webp)"></div><span class="cap">Light the Core</span></div>
+   <h3>Light the Core <a href="https://sujal-hiro.itch.io/light-the-core" target="_blank" rel="noopener noreferrer">play ↗</a></h3><p class="k">puzzle · Unity · browser + phone · solo</p><p>Bend a beam of light through rooms in as few moves as you can.</p></article>
+  <article class="card rv"><div class="pol" style="--r:-1.5deg"><i class="pin"></i><div class="ph" style="background-image:url(Images/itch_purffect_5.webp)"></div><span class="cap">the lazy cat one</span></div>
+   <h3>Purffect Bedtime <a href="https://sujal-hiro.itch.io/purffect-bedtime" target="_blank" rel="noopener noreferrer">play ↗</a></h3><p class="k">cosy puzzle · Unity · browser · solo</p><p>A very lazy cat needs to get to bed. You help.</p></article>
+  <article class="card rv"><div class="pol" style="--r:1.5deg"><i class="tape"></i><div class="ph" style="background-image:url(Images/image_28.webp)"><video muted loop playsinline preload="none" src="Images/preview_video_7.mp4"></video></div><span class="cap">Mars Survivor</span></div>
+   <h3>Mars Survivor <a href="Images/video_7.mp4" data-media="video" data-title="Mars Survivor">watch →</a></h3><p class="k">survival · PC · Unity</p><p><b>My part:</b> collection systems, crystal spawners, the core loop, UI and story.</p></article>
+  <article class="card rv"><div class="pol" style="--r:-2deg"><i class="pin"></i><div class="ph" style="background-image:url(Images/poster_video_1.jpg)"><video muted loop playsinline preload="none" src="Images/preview_video_1.mp4"></video></div><span class="cap">Treasure Hunt</span></div>
+   <h3>Treasure Hunt <a href="Images/video_1.mp4" data-media="video" data-title="Treasure Hunt">watch →</a></h3><p class="k">open world · PC · Unity</p><p><b>My part:</b> game logic, audio and the whole UI.</p></article>
+  <article class="card rv"><div class="pol" style="--r:2deg"><i class="tape"></i><div class="ph" style="background-image:url(Images/image_2.webp)"></div><span class="cap">AR apps</span></div>
+   <h3>AR Applications <a href="Images/video_5.mp4" data-media="video" data-title="AR Applications">watch →</a></h3><p class="k">AR · Android · Vuforia</p><p>A balloon shooter and a piano you can play in AR, using image targets and virtual buttons.</p></article>
+ </div>
+ <div class="grid more" id="more" hidden><article class="card"><div class="pol"><div class="ph" style="background-image:url(Images/image_5.webp)"></div><span class="cap"></span></div><h3>It's All About Us! <a href="Images/video_8.mp4" data-media="video" data-title="It's All About Us!">watch →</a></h3><p class="k">co-op platformer · Global Game Jam · 1st place</p><p>A duality-themed 2D co-op game built in 48 hours. I led the team of six as lead programmer.</p></article><article class="card"><div class="pol"><div class="ph" style="background-image:url(Images/image_50.webp)"></div><span class="cap"></span></div><h3>Spin <a href="Images/video_9.mp4" data-media="video" data-title="Spin">watch →</a></h3><p class="k">hyper-casual · Android · on Google Play</p><p>Co-designed and programmed the player mechanics and an experimental enemy AI.</p></article><article class="card"><div class="pol"><div class="ph" style="background-image:url(Images/image_56.webp)"></div><span class="cap"></span></div><h3>Square Madness <a href="Images/video_4.mp4" data-media="video" data-title="Square Madness">watch →</a></h3><p class="k">arcade · Android · Unity</p><p>Taken end to end: UI, sprite management, scene transitions, PlayerPrefs and Unity Ads.</p></article><article class="card"><div class="pol"><div class="ph" style="background-image:url(Images/image_45.webp)"></div><span class="cap"></span></div><h3>Saloon Shooter <a href="Images/video_2.mp4" data-media="video" data-title="Saloon Shooter">watch →</a></h3><p class="k">FPS · PC · Unity</p><p>A gunslinger takes on rivals in saloon shooting challenges against the clock.</p></article><article class="card"><div class="pol"><div class="ph" style="background-image:url(Images/image_36.webp)"></div><span class="cap"></span></div><h3>TopG Car Madness <a href="Images/image_36.webp" data-media="image" data-title="TopG Car Madness">view →</a></h3><p class="k">arcade racing · Unity</p><p>Gameplay prototype.</p></article><article class="card"><div class="pol"><div class="ph" style="background-image:url(Images/poster_video_10.jpg)"></div><span class="cap"></span></div><h3>Isometric Game <a href="Images/video_10.mp4" data-media="video" data-title="Isometric Game">watch →</a></h3><p class="k">isometric · Unity</p><p>Gameplay prototype.</p></article></div><div class="morewrap"><button class="morebtn" id="moreBtn" aria-expanded="false" aria-controls="more">Show 6 more projects <span>↓</span></button></div>
+</section>
 
-  <script type="module" src="./assets/js/main.js?v=7"></script>
+<section class="s" id="about">
+ <div class="sh"><h2>How I got here</h2><div class="note pinned" style="background:var(--n1);--r:3deg"><i class="pin"></i>won GGJ Chennai '22 with my team!</div></div>
+ <div class="exp"><div class="slip rv"><span class="yr">Dec 2024 → now</span><b>Unity Developer · The Alter Office</b><ul><li>Held a strict 60 FPS on mobile through profiling, core stabilisation and efficient rendering</li><li>Built drag-and-drop interaction systems and the game feel around them</li><li>Wrote custom shaders and VFX alongside the 3D art team</li><li>Designed a modular architecture for in-game UI carousels</li><li>Built custom Unity Editor tools for the asset pipeline</li><li>Built automation tools that turn design files into Unity-ready assets, removing manual hand-off between designers and developers</li><li>Integrated Unity MCP testing agents to catch edge cases in QA</li></ul><div class="stack"><span>Unity</span><span>C#</span><span>Profiler</span><span>Shaders</span><span>VFX</span><span>Editor tools</span><span>Automation</span><span>Unity MCP</span></div></div><div class="slip rv"><span class="yr">Sep 2023 → Jan 2024</span><b>Unity Developer · SuperBolter</b><ul><li>Engineered a GLB export pipeline that dynamically resizes 3D assets for high-performance AR</li><li>Built editor tooling, including vertex snapping, for precise environment building</li><li>Worked on HDRP projects</li><li>Designed a dynamic theme generation system and led UI overhauls</li></ul><div class="stack"><span>Unity</span><span>HDRP</span><span>GLB / GLTF</span><span>AR</span><span>Editor tools</span><span>Plastic SCM</span></div></div><div class="slip rv"><span class="yr">Jun 2023 → Sep 2023</span><b>Unity Developer Intern · SuperBolter</b><ul><li>Optimised 3D models with technical artists for accurate rendering and GLTF / USDZ conversion</li><li>Configured Asset Bundles to streamline the pipeline and improve runtime memory</li></ul><div class="stack"><span>Asset Bundles</span><span>GLTF / USDZ</span><span>Memory</span></div></div><div class="slip rv"><span class="yr">2022</span><b>Lead Programmer · Global Game Jam, Chennai</b><ul><li>Led a team of six to first place in 48 hours with It's All About Us!</li></ul></div><div class="slip rv"><span class="yr">2020 → 2023</span><b>B.Sc. Game Development · Jain University</b><ul><li>Engines, gameplay programming and design · CGPA 8.2</li></ul></div></div>
+ <div class="labels">
+  <span style="--r:-2deg">Unity</span><span style="--r:1deg">C#</span><span style="--r:-1deg">C++</span><span style="--r:2deg">HDRP</span><span style="--r:-1.5deg">shaders &amp; VFX</span><span style="--r:1deg">profiling</span><span style="--r:-2deg">editor tools</span><span style="--r:1.5deg">game feel</span><span style="--r:-1deg">Blender</span><span style="--r:2deg">Git</span>
+ </div>
+</section>
+
+<section class="s">
+ <div class="sh"><h2>Play something</h2><span class="hd">I wrote this one from scratch</span></div>
+ <div class="arcade rv"><div class="game">
+  <div class="gbar"><span>score <b id="siScore">0</b></span><span>wave <b id="siWave">1</b></span><span>lives <b id="siLives">3</b></span><span>best <b id="siBest">0</b></span><span class="gact"><button type="button" class="gbtn" id="siPause" hidden>pause</button><button type="button" class="gbtn p" id="siStart">▶ play</button></span></div>
+  <div class="gscr"><canvas id="siCanvas" width="960" height="540" role="img" aria-label="Space Invaders playfield"></canvas>
+   <div class="ghint" id="siHint"><strong>Space Invaders</strong><span>Arrows or A / D to steer, P to pause. The gun fires itself.</span></div></div>
+  <div class="gpad" id="siPad"><button type="button" data-si="left" aria-label="Move left">‹</button><button type="button" data-si="right" aria-label="Move right">›</button></div>
+ </div></div>
+</section>
+
+<section class="bye" id="hi">
+ <span class="hd">so…</span>
+ <h2>say hi</h2>
+ <a class="mail" href="mailto:iam.sujalramesh@gmail.com">iam.sujalramesh@gmail.com</a>
+ <div class="btns"><a class="p" href="https://drive.google.com/file/d/1MkevrUhK9BrIV1J8NdFftmxfhc38uF57/view?usp=sharing" target="_blank" rel="noopener noreferrer">résumé</a><a href="https://www.linkedin.com/in/sujalramesh/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://sujal-hiro.itch.io" target="_blank" rel="noopener noreferrer">itch.io ↗</a><a href="https://github.com/Sujal-Hiro" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</section>
+<footer><span>© 2026 Sujal Ramesh · Bengaluru</span><span>made by hand, pinned with care</span></footer>
+<dialog class="viewer" id="viewer" aria-label="Gameplay viewer"><button type="button" class="vclose" id="vclose" aria-label="Close">×</button><p class="vtitle" id="vtitle"></p><div class="vbox" id="vbox"></div></dialog>
+</div>
+<script type="module" src="./assets/js/home.js?v=9"></script>
 </body>
-
 </html>

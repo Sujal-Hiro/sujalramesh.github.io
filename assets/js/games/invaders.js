@@ -17,7 +17,7 @@
   is worth the least and is nearly submerged.
 ===============================================*/
 
-import { reduceMotion } from '../core/env.js?v=7'
+import { reduceMotion } from '../core/env.js?v=8'
 
 export function initInvaders() {
 	const siCanvas = document.getElementById('siCanvas')
@@ -43,10 +43,10 @@ export function initInvaders() {
 	   tokens do not apply. Canvas2D also silently ignores an invalid
 	   fillStyle and keeps the previous value, which makes any colour
 	   bug here near-impossible to spot. */
-	const LIT = '#d8ffe8'
-	const HOT = '#7dffb0'
-	const FLEET = '#3fb571'
-	const DIM = '#1f7a48'
+	const LIT = '#f1ebe0'
+	const HOT = '#e2c493'
+	const FLEET = '#c9a978'
+	const DIM = '#7a5b45'
 
 	// Row 0 sits furthest back and is worth the most, so it is the
 	// only rank that gets the accent.
