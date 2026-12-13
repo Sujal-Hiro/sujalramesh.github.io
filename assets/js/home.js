@@ -21,3 +21,4 @@ import('./games/buddy.js?v=13').then(m=>m.initBuddy()).catch(()=>{})
 // below-the-fold pictures load only when you scroll near them
 const lazy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.style.backgroundImage=`url(${e.target.dataset.bg})`;lazy.unobserve(e.target)}),{rootMargin:'600px 0px'})
 document.querySelectorAll('[data-bg]').forEach(el=>lazy.observe(el))
+import('./ui/menu.js?v=1').then(m=>m.initMenu()).catch(()=>{})
