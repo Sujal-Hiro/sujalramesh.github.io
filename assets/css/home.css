@@ -184,3 +184,8 @@ section.s .card p{line-height:1.6}
 .ground{height:120px}
 .note.respawn{position:absolute;right:0;bottom:44px;max-width:210px;font-size:23px;padding:12px 14px}
 @media (max-width:640px){.ground{height:150px}.note.respawn{max-width:180px;font-size:21px;bottom:40px}}
+
+/* little guy: real hit box, above the note */
+#guy{z-index:4;width:33px;height:36px}
+#guy:before{content:'';position:absolute;inset:-14px -12px -10px;}
+.note.respawn{z-index:2}
