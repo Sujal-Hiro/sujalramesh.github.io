@@ -9,17 +9,16 @@
   parsed before this executes.
 ===============================================*/
 
-import { can3D } from './core/env.js?v=7'
-import { initHeader, initReveal } from './core/scroll.js?v=7'
-import { initNav, initRole, initYear, initVideo } from './ui/nav.js?v=7'
-import { initFilters, initStagger } from './ui/gallery.js?v=7'
-import { initLightbox } from './ui/lightbox.js?v=7'
-import { initInvaders } from './games/invaders.js?v=7'
-import { initTargetRush } from './games/target-rush.js?v=7'
+import { can3D } from './core/env.js?v=8'
+import { initHeader, initReveal } from './core/scroll.js?v=8'
+import { initNav, initYear, initVideo } from './ui/nav.js?v=8'
+import { initFilters, initStagger } from './ui/gallery.js?v=8'
+import { initLightbox } from './ui/lightbox.js?v=8'
+import { initInvaders } from './games/invaders.js?v=8'
+import { initTargetRush } from './games/target-rush.js?v=8'
 
 initHeader()
 initNav()
-initRole()
 initYear()
 
 initStagger()
@@ -41,7 +40,7 @@ initTargetRush()
 const glCanvas = document.getElementById('heroGl')
 
 if (glCanvas && can3D()) {
-	import('./three/gamepad.js?v=7')
+	import('./three/gamepad.js?v=8')
 		.then(m => m.initGamepad(glCanvas))
 		.catch(() => glCanvas.remove())
 } else if (glCanvas) {

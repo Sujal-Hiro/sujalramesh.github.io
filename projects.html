@@ -23,15 +23,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./assets/css/tokens.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/base.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/layout.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/components.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/effects.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/games.css?v=7" />
-  <link rel="stylesheet" href="./assets/css/pages.css?v=7" />
+  <link rel="stylesheet" href="./assets/css/tokens.css?v=8" />
+  <link rel="stylesheet" href="./assets/css/base.css?v=8" />
+  <link rel="stylesheet" href="./assets/css/layout.css?v=8" />
+  <link rel="stylesheet" href="./assets/css/components.css?v=8" />
+  <link rel="stylesheet" href="./assets/css/effects.css?v=8" />
+  <link rel="stylesheet" href="./assets/css/games.css?v=8" />
+  <link rel="stylesheet" href="./assets/css/pages.css?v=8" />
   <!-- motion.css last: every preference query lives there and must win -->
-  <link rel="stylesheet" href="./assets/css/motion.css?v=7" />
+  <link rel="stylesheet" href="./assets/css/motion.css?v=8" />
   <link rel="shortcut icon" type="image/png" href="Images/Icon-Website.png">
 
 </head>
@@ -244,6 +244,8 @@
         if (shown) return
         shown = true
         document.documentElement.classList.add('js-failed')
+        // Visitors get the readable fallback, never a red debug bar.
+        if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) return
         var b = document.createElement('div')
         b.setAttribute('role', 'alert')
         b.style.cssText =
@@ -264,7 +266,7 @@
     })()
   </script>
 
-  <script type="module" src="./assets/js/main.js?v=7"></script>
+  <script type="module" src="./assets/js/main.js?v=8"></script>
 </body>
 
 </html>

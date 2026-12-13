@@ -1,12 +1,10 @@
 /*===============================================
-  Mobile navigation, the rotating hero role, the
-  footer year, and inline-video autoplay.
+  Mobile navigation, the footer year, and
+  inline-video autoplay.
 
   Small, unrelated behaviours that each cost a few
   lines and would be silly as separate files.
 ===============================================*/
-
-import { reduceMotion } from '../core/env.js?v=7'
 
 export function initNav() {
 	const nav = document.getElementById('nav')
@@ -30,23 +28,6 @@ export function initNav() {
 			navBtn.focus()
 		}
 	})
-}
-
-export function initRole() {
-	const el = document.getElementById('role')
-	if (!el || reduceMotion()) return
-
-	const roles = ['Unity Developer', 'Gameplay Programmer', 'Game Designer', 'Technical Artist']
-	let i = 0
-
-	setInterval(() => {
-		i = (i + 1) % roles.length
-		el.textContent = roles[i]
-		// Restart the entrance animation on the same node.
-		el.style.animation = 'none'
-		void el.offsetWidth
-		el.style.animation = ''
-	}, 2800)
 }
 
 export function initYear() {

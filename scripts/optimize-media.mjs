@@ -8,7 +8,8 @@
  * The fix is an architecture change, not just recompression. Each video now
  * produces three artifacts:
  *
- *   Images/video_N.mp4          full clip, fits a 1280x1280 box, CRF 28, no audio.
+ *   Images/video_N.mp4          full clip, fits a 1280x1280 box (never upscaled),
+ *                               max 30 fps, CRF 29 capped at 900 kbps, no audio.
  *                               Only ever fetched when the visitor clicks to open
  *                               the lightbox.
  *   Images/preview_video_N.mp4  first 10s, fits a 640x640 box, CRF 32, no audio.
@@ -53,7 +54,7 @@ const mb = b => (b / 1024 / 1024).toFixed(2)
 
 // Fit inside a square box without distorting, then round to even dimensions (H.264 requires it).
 const fitBox = size =>
-	`scale=w=${size}:h=${size}:force_original_aspect_ratio=decrease,scale=trunc(iw/2)*2:trunc(ih/2)*2`
+	`scale=w='min(iw,${size})':h='min(ih,${size})':force_original_aspect_ratio=decrease,scale=trunc(iw/2)*2:trunc(ih/2)*2`
 
 const run = args =>
 	execFileSync(ffmpeg, ['-y', '-loglevel', 'error', ...args], { stdio: ['ignore', 'ignore', 'inherit'] })
@@ -95,8 +96,9 @@ for (const name of videos) {
 	// Full-quality clip, for the lightbox.
 	run([
 		'-i', src,
-		'-vf', fitBox(FULL_BOX),
-		'-c:v', 'libx264', '-crf', '28', '-preset', 'slow',
+		'-vf', `fps=fps='min(source_fps,30)',${fitBox(FULL_BOX)}`,
+		'-c:v', 'libx264', '-crf', '29', '-preset', 'slower',
+		'-maxrate', '900k', '-bufsize', '1800k',
 		'-profile:v', 'high', '-pix_fmt', 'yuv420p',
 		'-movflags', '+faststart', '-an',
 		fullTmp,

@@ -168,10 +168,6 @@
   color: var(--ink-2);
 }
 
-.hero__role .sep {
-  color: var(--ink-faint);
-}
-
 .hero__bio {
   max-width: var(--measure);
   color: var(--ink-2);

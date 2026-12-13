@@ -8,8 +8,8 @@
   content arrive once.
 ===============================================*/
 
-import { reduceMotion } from './env.js?v=7'
-import { add } from './loop.js?v=7'
+import { reduceMotion } from './env.js?v=8'
+import { add } from './loop.js?v=8'
 
 /*------------------------- header -------------------------*/
 

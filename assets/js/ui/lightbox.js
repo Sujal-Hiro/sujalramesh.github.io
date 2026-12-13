@@ -12,7 +12,7 @@
   under the pointer.
 ===============================================*/
 
-import { reduceMotion } from '../core/env.js?v=7'
+import { reduceMotion } from '../core/env.js?v=8'
 
 export function initLightbox() {
 	const box = document.getElementById('lightbox')
