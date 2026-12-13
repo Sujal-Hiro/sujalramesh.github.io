@@ -1,0 +1,390 @@
+/*==============================================================
+  Layout - header, hero, process, contact, footer
+==============================================================*/
+
+/*--------------------------- header ---------------------------*/
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  background: color-mix(in srgb, var(--bg) 86%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--t-3) var(--out);
+}
+
+.site-header.is-stuck {
+  border-bottom-color: var(--rule);
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--ink);
+}
+
+.brand b {
+  font-weight: 500;
+}
+
+.brand span {
+  color: var(--ink-faint);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 2.75rem);
+}
+
+.nav a {
+  position: relative;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--ink-muted);
+  padding-block: 0.4rem;
+  transition: color var(--t-2) var(--out);
+}
+
+.nav a:hover {
+  color: var(--ink);
+}
+
+/* A 1px rule, drawn from the left. No glow, no slab. */
+.nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background: var(--accent);
+  transition: width var(--t-3) var(--out);
+}
+
+.nav a:hover::after,
+.nav a[aria-current='true']::after {
+  width: 100%;
+}
+
+.icon-btn {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color var(--t-2) var(--out), background-color var(--t-2) var(--out);
+}
+
+.icon-btn:hover {
+  border-color: var(--ink);
+  background: var(--paper-2);
+}
+
+.nav-toggle {
+  display: none;
+}
+
+/*---------------------------- hero ----------------------------*/
+
+.hero {
+  padding-block: clamp(3rem, 9svh, 6.5rem) clamp(4rem, 10vw, 8rem);
+}
+
+.hero .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.hero__text {
+  max-width: 34rem;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--ink-muted);
+  margin-bottom: clamp(1.75rem, 4vw, 2.75rem);
+}
+
+.eyebrow::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--p);
+  box-shadow: 0 0 8px var(--p);
+}
+
+.hero h1 {
+  margin-bottom: 1.5rem;
+}
+
+/* The one italic on the site. A serif's italic is a different
+   drawing, not a slant, so it earns its place on a name. */
+.hero h1 em {
+  font-style: italic;
+}
+
+.hero__role {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 0.9rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  color: var(--ink-2);
+}
+
+.hero__bio {
+  max-width: var(--measure);
+  color: var(--ink-2);
+  margin-bottom: clamp(2rem, 4vw, 2.75rem);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+}
+
+/*------------------------- hero object -------------------------*/
+
+/* The gamepad. One object, lit properly, given room. It is the
+   only image on the page that is not the work itself, so it has
+   to be genuinely well made or it should not be here. */
+.hero__object {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  max-height: 78svh;
+}
+
+.hero__gl {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity var(--t-5) var(--out);
+}
+
+.hero__gl.is-live {
+  opacity: 1;
+}
+
+/* Shown until (or unless) the model loads, so the column is never
+   an empty hole: a quiet plotted contour of the same object. */
+.hero__object::before {
+  content: '';
+  position: absolute;
+  inset: 12%;
+  border: 1px solid var(--rule);
+  border-radius: 50% 50% 46% 46% / 60% 60% 40% 40%;
+  opacity: 0.9;
+  transition: opacity var(--t-4) var(--out);
+}
+
+/* Two selectors on purpose. The host class is set in the load
+   callback, but :has() keys off the canvas going live - so whichever
+   lands first clears the placeholder, and there is never a window
+   where the contour and the point cloud are both painted. */
+.hero__object.is-loaded::before,
+.hero__object:has(.hero__gl.is-live)::before {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--t-3) var(--out), visibility 0s linear var(--t-3);
+}
+
+/* A caption, as on a plate in a catalogue. */
+/* Clear of the contact shadow, which reaches further down the
+   frame than the object itself does. */
+.hero__caption {
+  position: absolute;
+  left: 0;
+  bottom: -1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink-faint);
+}
+
+.hero__caption::before {
+  content: '';
+  width: 18px;
+  height: 1px;
+  background: var(--rule-strong);
+}
+
+@media (max-width: 900px) {
+  .hero .wrap {
+    grid-template-columns: 1fr;
+  }
+
+  /* The object column goes entirely, rather than shrinking.
+
+     Below 900px can3D() has already refused to load the model, so
+     all that would remain is the placeholder contour - a large
+     empty shape occupying most of a phone screen for no reason.
+     A type-only hero is stronger than a hero with a hole in it. */
+  .hero__object {
+    display: none;
+  }
+}
+
+/*--------------------------- process ---------------------------*/
+
+/* Idea, Design, Develop, Test, Play. A printed run of labels on a
+   rule. It does not animate: it is a statement of process, not a
+   progress bar. */
+.process {
+  border-block: 1px solid var(--rule);
+  padding-block: clamp(1.5rem, 3vw, 2rem);
+}
+
+.process ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem clamp(1.5rem, 5vw, 4rem);
+}
+
+.process li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--ink-2);
+}
+
+.process li b {
+  font-weight: 500;
+  color: var(--ink-faint);
+}
+
+/*--------------------------- contact ---------------------------*/
+
+.contact {
+  padding-block: var(--section-gap);
+  border-top: 1px solid var(--rule);
+}
+
+.contact h2 {
+  max-width: 16ch;
+  margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.contact__mail {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  line-height: 1.1;
+  color: var(--p-hi);
+  text-shadow: 0 0 20px var(--p-glow);
+  border-bottom: 1px solid var(--accent-line);
+  transition: border-color var(--t-2) var(--out);
+}
+
+.contact__mail:hover {
+  border-bottom-color: var(--accent);
+}
+
+.contact__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2.5rem;
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+/*--------------------------- footer ---------------------------*/
+
+.site-footer {
+  padding-block: 2.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.site-footer .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.site-footer a:hover {
+  color: var(--accent);
+}
+
+/*-------------------------- responsive --------------------------*/
+
+@media (max-width: 900px) {
+  .nav-toggle {
+    display: grid;
+  }
+
+  .nav {
+    position: fixed;
+    inset: var(--header-h) 0 auto 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.5rem var(--gutter) 1.5rem;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    transform: translateY(-101%);
+    visibility: hidden;
+    transition: transform var(--t-3) var(--out), visibility 0s linear var(--t-3);
+  }
+
+  .nav.is-open {
+    transform: none;
+    visibility: visible;
+    transition: transform var(--t-3) var(--out), visibility 0s linear 0s;
+  }
+
+  .nav a {
+    padding-block: 0.9rem;
+    font-size: var(--step--1);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .nav a::after {
+    display: none;
+  }
+}

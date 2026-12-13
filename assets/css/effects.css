@@ -1,0 +1,76 @@
+/*==============================================================
+  Effects
+
+  Deliberately almost empty. The previous design carried an
+  atmosphere layer, a vignette, grain, scanlines, HUD brackets,
+  corner glows and a cursor spotlight. None of that survives:
+  on paper, structure comes from rules and alignment, and every
+  effect removed is one less thing competing with the work.
+
+  What is left is entrance reveal and a masked line for the
+  hero name.
+==============================================================*/
+
+/*------------------------ scroll reveal ------------------------*/
+
+/* Short, small, once. 10px and 560ms - enough to feel considered,
+   not enough to make anyone wait. */
+.reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity var(--t-4) var(--out), transform var(--t-4) var(--out);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Children stagger by index, set inline from JS. Capped, or the
+   fortieth gallery tile waits well over a second. */
+.reveal[style*='--i'] {
+  transition-delay: calc(min(var(--i), 8) * 55ms);
+}
+
+/* A wrapper whose lines are masked must not fade or move itself.
+   The mask IS the animation, and fading the parent hides it. */
+.reveal:has(.line-mask) {
+  opacity: 1;
+  transform: none;
+}
+
+/*--------------------- masked line reveal ---------------------*/
+
+/* The name rises from behind a hard edge rather than fading in.
+   Used once, on the h1. */
+.line-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.12em;
+}
+
+.line-mask > span {
+  display: block;
+  transform: translateY(105%);
+  transition: transform var(--t-5) var(--out);
+  transition-delay: calc(var(--l, 0) * 110ms);
+}
+
+.is-visible .line-mask > span,
+.line-mask.is-visible > span {
+  transform: none;
+}
+
+/*------------------------ rule draw-in ------------------------*/
+
+/* Section rules draw across as the section arrives. The only
+   other motion on the page. */
+.rule-draw {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--t-5) var(--out);
+}
+
+.rule-draw.is-visible {
+  transform: scaleX(1);
+}

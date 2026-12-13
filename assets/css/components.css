@@ -1,0 +1,476 @@
+/*==============================================================
+  Components - buttons, work index, media, timeline, skills,
+  lightbox
+==============================================================*/
+
+/*--------------------------- buttons ---------------------------*/
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.85em 1.6em;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  line-height: 1;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color var(--t-2) var(--out), color var(--t-2) var(--out),
+    border-color var(--t-2) var(--out);
+}
+
+/* Phosphor fill, black text. The one solid block of colour on the
+   page, so there is exactly one primary button per screen. */
+.btn-primary {
+  background: var(--p);
+  border-color: var(--p);
+  color: var(--bg);
+  box-shadow: 0 0 18px -4px var(--p-glow);
+}
+
+.btn-primary:hover {
+  background: var(--p-hi);
+  border-color: var(--p-hi);
+  box-shadow: 0 0 26px -4px var(--p-glow);
+}
+
+.btn-ghost {
+  border-color: var(--rule-strong);
+  color: var(--ink-2);
+}
+
+.btn-ghost:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+/*------------------------- work index -------------------------*/
+
+/* A numbered index, not a grid of cards. Rows on hairlines read
+   as a considered list of work; six equal boxes read as a
+   template. This is the single biggest structural decision on the
+   page. */
+.index {
+  border-top: 1px solid var(--rule);
+}
+
+.index__row {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 5fr) minmax(0, 5fr) 2rem;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  align-items: baseline;
+  padding-block: clamp(1.5rem, 3.5vw, 2.4rem);
+  border-bottom: 1px solid var(--rule);
+  color: inherit;
+  transition: background-color var(--t-2) var(--out);
+}
+
+.index__row:hover {
+  background: var(--p-soft);
+}
+
+.index__n {
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.1em;
+  color: var(--ink-faint);
+  transition: color var(--t-2) var(--out);
+}
+
+.index__row:hover .index__n {
+  color: var(--accent);
+}
+
+.index__title {
+  color: var(--p-hi);
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.index__desc {
+  font-size: var(--step--1);
+  color: var(--ink-muted);
+  max-width: 48ch;
+}
+
+.index__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  margin-top: 0.7rem;
+}
+
+.index__arrow {
+  justify-self: end;
+  width: 15px;
+  height: 15px;
+  color: var(--ink-faint);
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity var(--t-2) var(--out), transform var(--t-2) var(--out),
+    color var(--t-2) var(--out);
+}
+
+.index__row:hover .index__arrow,
+.index__row:focus-visible .index__arrow {
+  opacity: 1;
+  transform: none;
+  color: var(--accent);
+}
+
+@media (max-width: 760px) {
+  .index__row {
+    grid-template-columns: 2.5rem 1fr;
+    gap: 0.35rem 1rem;
+  }
+
+  .index__desc {
+    grid-column: 2;
+  }
+
+  .index__arrow {
+    display: none;
+  }
+}
+
+/*---------------------------- tags ----------------------------*/
+
+/* Plain mono words separated by rules, not pills. A pill is a
+   button that does nothing; a word is just a word. */
+.tag {
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  min-width: 0;
+}
+
+/*--------------------------- media ---------------------------*/
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+}
+
+.tile {
+  display: block;
+  width: 100%;
+  padding: 0;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+  background: none;
+}
+
+.tile__frame {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  background: var(--bg-2);
+  border-radius: var(--radius-sm);
+  aspect-ratio: 4 / 3;
+}
+
+.tile img,
+.tile video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--t-4) var(--out);
+}
+
+.tile:hover img,
+.tile:hover video {
+  transform: scale(1.03);
+}
+
+.tile__cap {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.85rem;
+  font-size: var(--step--1);
+  color: var(--ink-2);
+  transition: color var(--t-2) var(--out);
+}
+
+.tile:hover .tile__cap {
+  color: var(--accent);
+}
+
+.tile.is-hidden {
+  display: none;
+}
+
+/*------------------------- gallery filters -------------------------*/
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  margin-bottom: clamp(2rem, 5vw, 3rem);
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.filter {
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--ink-faint);
+  cursor: pointer;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid transparent;
+  transition: color var(--t-2) var(--out), border-color var(--t-2) var(--out);
+}
+
+.filter:hover {
+  color: var(--ink);
+}
+
+.filter[aria-pressed='true'] {
+  color: var(--ink);
+  border-bottom-color: var(--accent);
+}
+
+/*--------------------------- timeline ---------------------------*/
+
+/* Dates hang in the left column; everything else aligns to one
+   line. No rail, no nodes - the alignment is the timeline. */
+.timeline {
+  border-top: 1px solid var(--rule);
+}
+
+.tl-item {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: clamp(0.5rem, 3vw, 2.5rem);
+  padding-block: clamp(1.75rem, 4vw, 2.75rem);
+  border-bottom: 1px solid var(--rule);
+}
+
+.tl-when {
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  color: var(--ink-faint);
+  padding-top: 0.35em;
+}
+
+.tl-item h3 {
+  margin-bottom: 0.2rem;
+}
+
+.tl-where {
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 0.8rem;
+}
+
+.tl-item p {
+  color: var(--ink-muted);
+  font-size: var(--step--1);
+  max-width: var(--measure);
+}
+
+@media (max-width: 760px) {
+  .tl-item {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .tl-when {
+    padding-top: 0;
+  }
+}
+
+/*---------------------------- skills ----------------------------*/
+
+/* Headings in the left column, the list running as text on the
+   right. Cards here would be eight boxes saying almost nothing. */
+.skills {
+  border-top: 1px solid var(--rule);
+}
+
+.skill-row {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: clamp(0.5rem, 3vw, 2.5rem);
+  padding-block: clamp(1.25rem, 3vw, 1.9rem);
+  border-bottom: 1px solid var(--rule);
+}
+
+.skill-row ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.5rem;
+}
+
+.skill-row li {
+  font-size: var(--step--1);
+  color: var(--ink-2);
+}
+
+/* An interpunct between items, printed rather than drawn. */
+.skill-row li:not(:last-child)::after {
+  content: '·';
+  margin-left: 0.5rem;
+  color: var(--ink-faint);
+}
+
+@media (max-width: 760px) {
+  .skill-row {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+}
+
+/*--------------------------- lightbox ---------------------------*/
+
+/* The one dark surface on the site. Media needs a dark ground to
+   read against, and a viewer is a mode, not a page. */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  place-items: center;
+  padding: var(--gutter);
+  overflow: hidden;
+  background: oklch(0.06 0.012 148 / 0.95);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.lightbox[open],
+.lightbox.is-open {
+  display: grid;
+}
+
+.lightbox img,
+.lightbox video {
+  width: auto;
+  height: auto;
+  max-width: min(100%, 1180px);
+  max-height: min(80vh, 780px);
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  background: #000;
+}
+
+.lightbox img {
+  touch-action: none;
+  cursor: zoom-in;
+  will-change: transform;
+}
+
+.lightbox img.is-zoomed {
+  cursor: grab;
+}
+
+.lightbox img.is-dragging {
+  cursor: grabbing;
+}
+
+@media (max-height: 620px) {
+
+  .lightbox img,
+  .lightbox video {
+    max-height: 64vh;
+  }
+}
+
+.lightbox .close {
+  position: absolute;
+  top: max(var(--gutter), 1rem);
+  right: max(var(--gutter), 1rem);
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  border: 1px solid oklch(0.80 0.19 148 / 0.30);
+  color: var(--fg);
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color var(--t-2) var(--out), border-color var(--t-2) var(--out);
+}
+
+.lightbox .close:hover {
+  background: oklch(0.80 0.19 148 / 0.16);
+  border-color: var(--p);
+}
+
+.lightbox :focus-visible {
+  outline-color: var(--p-hi);
+}
+
+/*------------------------ zoom controls ------------------------*/
+
+.zoombar {
+  position: absolute;
+  bottom: max(var(--gutter), 1rem);
+  left: 50%;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  transform: translateX(-50%);
+  border: 1px solid oklch(0.80 0.19 148 / 0.24);
+  border-radius: var(--radius-sm);
+  background: oklch(0.08 0.015 148 / 0.78);
+}
+
+.zoombar__btn {
+  min-width: 36px;
+  height: 34px;
+  padding: 0 0.5rem;
+  border-radius: var(--radius-sm);
+  color: var(--fg);
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color var(--t-2) var(--out);
+}
+
+.zoombar__btn:hover:not(:disabled) {
+  background: oklch(0.80 0.19 148 / 0.18);
+}
+
+.zoombar__btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.zoombar__level {
+  min-width: 60px;
+  font-size: var(--step--2);
+  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+}

@@ -1,530 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Portfolio" />
+  <title>Gallery | Sujal Ramesh</title>
+  <meta name="description" content="Screenshots, gameplay clips and art from Sujal Ramesh's games." />
+  <meta name="author" content="Sujal Ramesh" />
+  <link rel="canonical" href="https://sujal-hiro.github.io/sujalramesh.github.io/portfolio.html" />
+  <meta name="theme-color" content="#0f0e0d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Gallery | Sujal Ramesh" />
+  <meta property="og:description" content="Screenshots, gameplay clips and art from Sujal Ramesh's games." />
+  <meta property="og:image" content="https://sujal-hiro.github.io/sujalramesh.github.io/Images/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet" />
-  <script src="https://kit.fontawesome.com/fa62c117c7.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="styles.css" />
-  <title>SR-Portfolio</title>
-  <link rel="shortcut icon" type="image" href="Images/Icon-Website.png">
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Nanum+Pen+Script&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/home.css?v=13" />
+  <link rel="stylesheet" href="./assets/css/pages.css?v=9" />
+  <link rel="shortcut icon" type="image/png" href="Images/Icon-Website.png">
 </head>
-
-<body class="light" id="top">
-  <canvas id="particleCanvas"></canvas>
-
-  <header class="header center">
-    <h3>
-      <a href="index.html" class="link">SR.</a>
-    </h3>
-
-    <nav class="nav center">
-      <ul class="nav__list center">
-
-        <li class="nav__list-item">
-          <a class="link link--nav" href="index.html">Home</a>
-        </li>
-
-
-      </ul>
-
-      <button type="button" aria-label="toggle theme" class="btn btn--icon">
-        <i aria-hidden="true" id="btn-theme" class="fas fa-moon"></i>
-      </button>
-
-      <!-- <button
-            type="button"
-            aria-label="toggle navigation"
-            class="btn btn--icon nav__hamburger"
-          >
-            <i aria-hidden="true" class="fas fa-bars"></i> -->
-      </button>
-    </nav>
-  </header>
-
-  <!-- Portfolio -->
-
-  <div class="container">
-    <div class="Portfolio_heading">
-      <h1>Portfolio</h1>
-      <h6>Games, Artworks & AR Applications</h6>
-    </div>
-    <div class="image-container">
-
-
-      <div class="portfolio-item" data-title="Game Footage" data-summary="Dynamic gameplay video showcasing mechanics">
-        <video src="Images/video_7.mp4" autoplay muted loop onclick="openModal('Images/video_7.mp4', 'video')"></video>
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Mars Survivor</h3>
-            <p class="overlay-summary">Dynamic gameplay video showcasing mechanics</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Game" data-summary="Screenshot of game scene">
-        <img src="Images/image_39.png" onclick="openModal('Images/image_39.png', 'image')" alt="Portfolio artwork"
-          loading="lazy">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Mars Survivor</h3>
-            <p class="overlay-summary">Shooting scene</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Game" data-summary="Screenshot of game scene">
-        <img src="Images/image_43.png" onclick="openModal('Images/image_43.png', 'image')" alt="Portfolio artwork"
-          loading="lazy">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Mars Survivor</h3>
-            <p class="overlay-summary">Screenshot</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Project" data-summary="Game development project">
-        <img src="Images/image_46.png" onclick="openModal('Images/image_46.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Mars Survivor</h3>
-            <p class="overlay-summary">Game development project</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Artwork" data-summary="Digital art creation">
-        <img src="Images/image_69.png" alt="" onclick="openModal('Images/image_69.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Artwork</h3>
-            <p class="overlay-summary">Digital art creation</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Concept" data-summary="Game concept and design">
-        <img src="Images/image_67.png" alt="" onclick="openModal('Images/image_67.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Concept</h3>
-            <p class="overlay-summary">Game concept and design</p>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="portfolio-item" data-title="Game Demo" data-summary="Interactive game demonstration">
-        <video src="Images/video_1.mp4" autoplay muted loop onclick="openModal('Images/video_1.mp4', 'video')"></video>
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Game Demo</h3>
-            <p class="overlay-summary">Interactive game demonstration</p>
-          </div>
-        </div>
-      </div>
-      <div class="portfolio-item" data-title="Game Scene" data-summary="In-game character and environment">
-        <img src="Images/image_17.png" alt="" onclick="openModal('Images/image_17.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Game Scene</h3>
-            <p class="overlay-summary">In-game character and environment</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="UI Design" data-summary="User interface and UX">
-        <img src="Images/image_62.png" alt="" onclick="openModal('Images/image_62.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">UI Design</h3>
-            <p class="overlay-summary">User interface and UX</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Environment" data-summary="Game environment design">
-        <img src="Images/image_47.png" alt="" onclick="openModal('Images/image_47.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Environment</h3>
-            <p class="overlay-summary">Game environment design</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Gameplay" data-summary="Core gameplay mechanics">
-        <img src="Images/image_22.png" alt="" onclick="openModal('Images/image_22.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Gameplay</h3>
-            <p class="overlay-summary">Core gameplay mechanics</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Screenshot" data-summary="Game screenshot">
-        <img src="Images/image_38.jpg" alt="" onclick="openModal('Images/image_38.jpg', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Screenshot</h3>
-            <p class="overlay-summary">Game screenshot</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Art" data-summary="Character and asset artwork">
-        <img src="Images/image_12.png" alt="" onclick="openModal('Images/image_12.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Art</h3>
-            <p class="overlay-summary">Character and asset artwork</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Design" data-summary="Visual design composition">
-        <img src="Images/image_53.png" alt="" onclick="openModal('Images/image_53.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Design</h3>
-            <p class="overlay-summary">Visual design composition</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Level Design" data-summary="Game level and layout">
-        <img src="Images/image_28.png" alt="" onclick="openModal('Images/image_28.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Level Design</h3>
-            <p class="overlay-summary">Game level and layout</p>
-          </div>
-        </div>
-      </div>
-
-
-
-
-      <div class="portfolio-item" data-title="Game" data-summary="Character portrait">
-        <img src="Images/image_63.png" alt="" onclick="openModal('Images/image_63.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Treasure Hunt</h3>
-            <p class="overlay-summary">Game</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Gameplay" data-summary="Game demonstration">
-        <video src="Images/video_10.mp4" autoplay muted loop
-          onclick="openModal('Images/video_10.mp4', 'video')"></video>
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Gameplay</h3>
-            <p class="overlay-summary">Game demonstration</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Environment" data-summary="Game world design">
-        <img src="Images/image_28.png" alt="" onclick="openModal('Images/image_28.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Environment</h3>
-            <p class="overlay-summary">Game world design</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Concept Art" data-summary="Initial concept design">
-        <img src="Images/image_27.png" alt="" onclick="openModal('Images/image_27.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Concept Art</h3>
-            <p class="overlay-summary">Initial concept design</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Artwork" data-summary="Digital creation">
-        <img src="Images/image_25.png" alt="" onclick="openModal('Images/image_25.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Artwork</h3>
-            <p class="overlay-summary">Digital creation</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Game Trailer" data-summary="Game preview footage">
-        <video src="Images/video_8.mp4" autoplay muted loop onclick="openModal('Images/video_8.mp4', 'video')"></video>
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Game Trailer</h3>
-            <p class="overlay-summary">Game preview footage</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Scene" data-summary="In-game scene">
-        <img src="Images/image_17.png" alt="" onclick="openModal('Images/image_17.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Scene</h3>
-            <p class="overlay-summary">In-game scene</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Asset" data-summary="Game asset artwork">
-        <img src="Images/image_16.png" alt="" onclick="openModal('Images/image_16.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Asset</h3>
-            <p class="overlay-summary">Game asset artwork</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Game" data-summary="Screenshot of game scene">
-        <img src="Images/image_15.png" alt="" onclick="openModal('Images/image_15.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">2d Game</h3>
-            <p class="overlay-summary">Game Screenshot</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Artwork" data-summary="Creative visual">
-        <img src="Images/image_35.png" alt="" onclick="openModal('Images/image_35.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Artwork</h3>
-            <p class="overlay-summary">Creative visual</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Game Art" data-summary="Game artwork">
-        <img src="Images/image_50.png" alt="" onclick="openModal('Images/image_50.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Game Art</h3>
-            <p class="overlay-summary">Game artwork</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="AR App Demo" data-summary="Augmented reality demonstration">
-        <video src="Images/video_5.mp4" autoplay muted loop onclick="openModal('Images/video_5.mp4', 'video')"></video>
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">AR App Demo</h3>
-            <p class="overlay-summary">Augmented reality demonstration</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Game Footage" data-summary="Gameplay video">
-        <video src="Images/video_9.mp4" autoplay muted loop onclick="openModal('Images/video_9.mp4', 'video')"></video>
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Game Footage</h3>
-            <p class="overlay-summary">Gameplay video</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Design" data-summary="Visual composition">
-        <img src="Images/image_58.png" alt="" onclick="openModal('Images/image_58.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Design</h3>
-            <p class="overlay-summary">Visual composition</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Character" data-summary="Character design">
-        <img src="Images/image_65.png" alt="" onclick="openModal('Images/image_65.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Character</h3>
-            <p class="overlay-summary">Character design</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Artwork" data-summary="Creative piece">
-        <img src="Images/image_6.jpg" alt="" onclick="openModal('Images/image_6.jpg', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Artwork</h3>
-            <p class="overlay-summary">Creative piece</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Game Demo" data-summary="Interactive demo">
-        <video src="Images/video_6.mp4" autoplay muted loop onclick="openModal('Images/video_6.mp4', 'video')"></video>
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Game Demo</h3>
-            <p class="overlay-summary">Interactive demo</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Screenshot" data-summary="Game screenshot">
-        <img src="Images/image_38.jpg" alt="" onclick="openModal('Images/image_38.jpg', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Screenshot</h3>
-            <p class="overlay-summary">Game screenshot</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Design" data-summary="UI Design">
-        <img src="Images/image_32.png" alt="" onclick="openModal('Images/image_32.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Design</h3>
-            <p class="overlay-summary">UI Design</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Game Asset" data-summary="Asset design">
-        <img src="Images/image_22.png" alt="" onclick="openModal('Images/image_22.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Game Asset</h3>
-            <p class="overlay-summary">Asset design</p>
-          </div>
-        </div>
-      </div>
-
-
-      <div class="portfolio-item" data-title="Concept" data-summary="Game concept">
-        <img src="Images/image_30.jpg" alt="" onclick="openModal('Images/image_30.jpg', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Pencil Art</h3>
-            <p class="overlay-summary">Naruto - Dattebayo</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Art" data-summary="Artwork creation">
-        <img src="Images/image_21.png" alt="" onclick="openModal('Images/image_21.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Art</h3>
-            <p class="overlay-summary">Artwork creation</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Design" data-summary="Graphic design">
-        <img src="Images/image_24.png" alt="" onclick="openModal('Images/image_24.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Design</h3>
-            <p class="overlay-summary">Graphic design</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="AR Experience" data-summary="Augmented reality app">
-        <img src="Images/image_10.png" alt="" onclick="openModal('Images/image_10.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">AR Experience</h3>
-            <p class="overlay-summary">Augmented reality app</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Banner" data-summary="Web banner design">
-        <img src="Images/image_7.png" alt="" onclick="openModal('Images/image_7.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Banner</h3>
-            <p class="overlay-summary">Web banner design</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Artwork" data-summary="Digital art">
-        <img src="Images/image_8.png" alt="" onclick="openModal('Images/image_8.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Artwork</h3>
-            <p class="overlay-summary">Digital art</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Poster" data-summary="Game poster">
-        <img src="Images/image_54.png" alt="" onclick="openModal('Images/image_54.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Poster</h3>
-            <p class="overlay-summary">Game poster</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Design" data-summary="Creative design">
-        <img src="Images/image_60.png" alt="" onclick="openModal('Images/image_60.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Design</h3>
-            <p class="overlay-summary">Creative design</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="portfolio-item" data-title="Final" data-summary="Project showcase">
-        <img src="Images/image_70.png" alt="" onclick="openModal('Images/image_70.png', 'image')">
-        <div class="portfolio-overlay">
-          <div class="overlay-content">
-            <h3 class="overlay-title">Final</h3>
-            <p class="overlay-summary">Project showcase</p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-    <!-- <div class="vid-container">
-            <video src="Images/It`s  all about Us! _ 2D Platformer _ Chennai 2022 -Global Game Jam.mp4"></video>
-          </div> -->
-  </div>
-
-  <div id="myModal" class="portfolio_popup">
-    <span class="close" onclick="closeModal()">&times;</span>
-    <div class="modal-content">
-      <img id="modalImage" style="display: none;">
-      <video id="modalVideo" width="100%" height="auto" controls preload="auto">
-        <source src="" type="video/mp4">
-        Your browser does not support the video tag.
-      </video>
-    </div>
-  </div>
-
-
-
-  <script src="./particles.js"></script>
-  <script src="./script.js"></script>
-
+<body><div class="light"></div>
+<div class="w"><header class="top"><a href="index.html"><b>sujal ramesh</b></a><nav><a href="index.html#games">games</a><a href="projects.html">projects</a><a href="portfolio.html" aria-current="page">gallery</a><a href="https://drive.google.com/file/d/1MkevrUhK9BrIV1J8NdFftmxfhc38uF57/view?usp=sharing" target="_blank" rel="noopener noreferrer">résumé</a></nav></header>
+<section class="phero"><span class="hd">screens, clips &amp; art</span><h1>Gallery</h1><p>Stills and gameplay footage from my games, plus some Photoshop work. Hover a clip to play it, click anything to see it big.</p>
+<div class="filters" role="group" aria-label="Filter the gallery"><button type="button" data-filter="all" aria-pressed="true">All <span>40</span></button><button type="button" data-filter="image" aria-pressed="false">Stills <span>33</span></button><button type="button" data-filter="video" aria-pressed="false">Footage <span>7</span></button></div></section>
+<section class="masonry">
+<figure class="gt" data-type="video"><a class="gimg vid" href="Images/video_7.mp4" data-media="video" data-title="Mars Survivor"><video src="Images/preview_video_7.mp4" poster="Images/poster_video_7.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><figcaption><b>Mars Survivor</b> · Dynamic gameplay video showcasing mechanics</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_39.webp" data-media="image" data-title="Saloon Shooter"><img src="Images/image_39.webp" alt="Saloon Shooter" loading="lazy" decoding="async"></a><figcaption><b>Saloon Shooter</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_43.webp" data-media="image" data-title="Saloon Shooter"><img src="Images/image_43.webp" alt="Saloon Shooter" loading="lazy" decoding="async"></a><figcaption><b>Saloon Shooter</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_46.webp" data-media="image" data-title="Saloon Shooter"><img src="Images/image_46.webp" alt="Saloon Shooter" loading="lazy" decoding="async"></a><figcaption><b>Saloon Shooter</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_69.webp" data-media="image" data-title="Artwork"><img src="Images/image_69.webp" alt="Artwork" loading="lazy" decoding="async"></a><figcaption><b>Artwork</b> · Digital art creation</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_67.png" data-media="image" data-title="Concept"><img src="Images/image_67.png" alt="Concept" loading="lazy" decoding="async"></a><figcaption><b>Concept</b> · Game concept and design</figcaption></figure>
+<figure class="gt" data-type="video"><a class="gimg vid" href="Images/video_1.mp4" data-media="video" data-title="Treasure Hunt"><video src="Images/preview_video_1.mp4" poster="Images/poster_video_1.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><figcaption><b>Treasure Hunt</b> · Gameplay</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_17.webp" data-media="image" data-title="It's All About Us!"><img src="Images/image_17.webp" alt="It's All About Us!" loading="lazy" decoding="async"></a><figcaption><b>It's All About Us!</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_62.webp" data-media="image" data-title="Treasure Hunt"><img src="Images/image_62.webp" alt="Treasure Hunt" loading="lazy" decoding="async"></a><figcaption><b>Treasure Hunt</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_47.webp" data-media="image" data-title="Isometric Game"><img src="Images/image_47.webp" alt="Isometric Game" loading="lazy" decoding="async"></a><figcaption><b>Isometric Game</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_22.webp" data-media="image" data-title="Gameplay"><img src="Images/image_22.webp" alt="Gameplay" loading="lazy" decoding="async"></a><figcaption><b>Gameplay</b> · Core gameplay mechanics</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_38.webp" data-media="image" data-title="TopG Car Madness"><img src="Images/image_38.webp" alt="TopG Car Madness" loading="lazy" decoding="async"></a><figcaption><b>TopG Car Madness</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_12.webp" data-media="image" data-title="Art"><img src="Images/image_12.webp" alt="Art" loading="lazy" decoding="async"></a><figcaption><b>Art</b> · Character and asset artwork</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_53.webp" data-media="image" data-title="Spin"><img src="Images/image_53.webp" alt="Spin" loading="lazy" decoding="async"></a><figcaption><b>Spin</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_28.webp" data-media="image" data-title="Mars Survivor"><img src="Images/image_28.webp" alt="Mars Survivor" loading="lazy" decoding="async"></a><figcaption><b>Mars Survivor</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_63.webp" data-media="image" data-title="Treasure Hunt"><img src="Images/image_63.webp" alt="Treasure Hunt" loading="lazy" decoding="async"></a><figcaption><b>Treasure Hunt</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="video"><a class="gimg vid" href="Images/video_10.mp4" data-media="video" data-title="Isometric Game"><video src="Images/preview_video_10.mp4" poster="Images/poster_video_10.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><figcaption><b>Isometric Game</b> · Gameplay</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_27.webp" data-media="image" data-title="Mars Survivor"><img src="Images/image_27.webp" alt="Mars Survivor" loading="lazy" decoding="async"></a><figcaption><b>Mars Survivor</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_25.webp" data-media="image" data-title="Artwork"><img src="Images/image_25.webp" alt="Artwork" loading="lazy" decoding="async"></a><figcaption><b>Artwork</b> · Digital creation</figcaption></figure>
+<figure class="gt" data-type="video"><a class="gimg vid" href="Images/video_8.mp4" data-media="video" data-title="It's All About Us!"><video src="Images/preview_video_8.mp4" poster="Images/poster_video_8.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><figcaption><b>It's All About Us!</b> · Gameplay</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_16.webp" data-media="image" data-title="It's All About Us!"><img src="Images/image_16.webp" alt="It's All About Us!" loading="lazy" decoding="async"></a><figcaption><b>It's All About Us!</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_15.webp" data-media="image" data-title="It's All About Us!"><img src="Images/image_15.webp" alt="It's All About Us!" loading="lazy" decoding="async"></a><figcaption><b>It's All About Us!</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_35.webp" data-media="image" data-title="Artwork"><img src="Images/image_35.webp" alt="Artwork" loading="lazy" decoding="async"></a><figcaption><b>Artwork</b> · Creative visual</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_50.webp" data-media="image" data-title="Spin"><img src="Images/image_50.webp" alt="Spin" loading="lazy" decoding="async"></a><figcaption><b>Spin</b> · Screenshot</figcaption></figure>
+<figure class="gt" data-type="video"><a class="gimg vid" href="Images/video_5.mp4" data-media="video" data-title="AR App Demo"><video src="Images/preview_video_5.mp4" poster="Images/poster_video_5.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><figcaption><b>AR App Demo</b> · Augmented reality demonstration</figcaption></figure>
+<figure class="gt" data-type="video"><a class="gimg vid" href="Images/video_9.mp4" data-media="video" data-title="Spin"><video src="Images/preview_video_9.mp4" poster="Images/poster_video_9.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><figcaption><b>Spin</b> · Gameplay</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_58.webp" data-media="image" data-title="Design"><img src="Images/image_58.webp" alt="Design" loading="lazy" decoding="async"></a><figcaption><b>Design</b> · Visual composition</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_65.webp" data-media="image" data-title="Character"><img src="Images/image_65.webp" alt="Character" loading="lazy" decoding="async"></a><figcaption><b>Character</b> · Character design</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_6.webp" data-media="image" data-title="Artwork"><img src="Images/image_6.webp" alt="Artwork" loading="lazy" decoding="async"></a><figcaption><b>Artwork</b> · Creative piece</figcaption></figure>
+<figure class="gt" data-type="video"><a class="gimg vid" href="Images/video_6.mp4" data-media="video" data-title="Game Demo"><video src="Images/preview_video_6.mp4" poster="Images/poster_video_6.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><span class="play">▶</span></a><figcaption><b>Game Demo</b> · Interactive demo</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_32.webp" data-media="image" data-title="Design"><img src="Images/image_32.webp" alt="Design" loading="lazy" decoding="async"></a><figcaption><b>Design</b> · UI Design</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_30.webp" data-media="image" data-title="Pencil Art"><img src="Images/image_30.webp" alt="Pencil Art" loading="lazy" decoding="async"></a><figcaption><b>Pencil Art</b> · Naruto - Dattebayo</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_21.webp" data-media="image" data-title="Art"><img src="Images/image_21.webp" alt="Art" loading="lazy" decoding="async"></a><figcaption><b>Art</b> · Artwork creation</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_24.webp" data-media="image" data-title="Design"><img src="Images/image_24.webp" alt="Design" loading="lazy" decoding="async"></a><figcaption><b>Design</b> · Graphic design</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_10.webp" data-media="image" data-title="AR Experience"><img src="Images/image_10.webp" alt="AR Experience" loading="lazy" decoding="async"></a><figcaption><b>AR Experience</b> · Augmented reality app</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_7.webp" data-media="image" data-title="Banner"><img src="Images/image_7.webp" alt="Banner" loading="lazy" decoding="async"></a><figcaption><b>Banner</b> · Web banner design</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_8.webp" data-media="image" data-title="Artwork"><img src="Images/image_8.webp" alt="Artwork" loading="lazy" decoding="async"></a><figcaption><b>Artwork</b> · Digital art</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_54.webp" data-media="image" data-title="Poster"><img src="Images/image_54.webp" alt="Poster" loading="lazy" decoding="async"></a><figcaption><b>Poster</b> · Game poster</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_60.webp" data-media="image" data-title="Design"><img src="Images/image_60.webp" alt="Design" loading="lazy" decoding="async"></a><figcaption><b>Design</b> · Creative design</figcaption></figure>
+<figure class="gt" data-type="image"><a class="gimg" href="Images/image_70.webp" data-media="image" data-title="Final"><img src="Images/image_70.webp" alt="Final" loading="lazy" decoding="async"></a><figcaption><b>Final</b> · Project showcase</figcaption></figure>
+</section>
+<section class="bye"><span class="hd">so…</span><h2>say hi</h2><a class="mail" href="mailto:iam.sujalramesh@gmail.com">iam.sujalramesh@gmail.com</a>
+<div class="btns"><a class="p" href="https://drive.google.com/file/d/1MkevrUhK9BrIV1J8NdFftmxfhc38uF57/view?usp=sharing" target="_blank" rel="noopener noreferrer">résumé</a><a href="https://www.linkedin.com/in/sujalramesh/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://sujal-hiro.itch.io" target="_blank" rel="noopener noreferrer">itch.io ↗</a><a href="https://github.com/Sujal-Hiro" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></section>
+<footer><span>© 2026 Sujal Ramesh · Bengaluru</span><span>made by hand, pinned with care</span></footer>
+</div>
+<dialog class="viewer" id="viewer" aria-label="Media viewer"><button type="button" class="vclose" id="vclose" aria-label="Close">×</button><p class="vtitle" id="vtitle"></p><div class="vbox" id="vbox"></div></dialog>
+<script type="module" src="./assets/js/pages.js?v=10"></script>
 </body>
-
 </html>

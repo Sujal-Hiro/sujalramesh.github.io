@@ -1,0 +1,160 @@
+/*==============================================================
+  MATRIX - design tokens
+  --------------------------------------------------------------
+  Phosphor green on black. A terminal, not a neon city.
+
+  The distinction matters: cyberpunk RGB means many saturated
+  hues fighting each other. This is ONE colour, the way a CRT
+  monitor has one colour, and everything is a value of it. That
+  constraint is what makes it look designed rather than loud.
+
+  Five rules:
+
+  1. ONE hue. 145deg, phosphor green. There is no second accent
+     and no hue cycling. Amber exists only as a warning state.
+  2. Dots are the texture. Grids, halftones, point clouds - the
+     whole page is built from a dot matrix, including the 3D.
+  3. Mono carries the interface. Labels, indices, dates, nav,
+     buttons. The serif appears once, on the name.
+  4. Glow is restraint, not decoration. Text gets a 1px phosphor
+     bloom, never a 40px smear.
+  5. Nothing cycles, strobes or rains. Falling code would be a
+     costume; a steady terminal is the real thing.
+==============================================================*/
+
+:root {
+  /*-------------------------- ground --------------------------*/
+
+  /* Not pure black. A CRT's black is lifted slightly by its own
+     glow, and a true #000 page makes the green look like it is
+     floating in a void rather than sitting on a surface. */
+  --bg: #050706;
+  --bg-2: #090d0b;
+  --bg-3: #0e1411;
+  --bg-lift: #131b16;
+
+  /*------------------------ phosphor ------------------------*/
+
+  /* One hue, six values. --p-hi is the only one bright enough for
+     small text; --p-dim and below are structure and texture. */
+  --p-hi: oklch(0.92 0.16 148);
+  --p: oklch(0.80 0.19 148);
+  --p-mid: oklch(0.66 0.17 148);
+  --p-dim: oklch(0.50 0.12 148);
+  --p-faint: oklch(0.38 0.08 148);
+  --p-ghost: oklch(0.30 0.05 148);
+
+  --p-soft: oklch(0.80 0.19 148 / 0.10);
+  --p-line: oklch(0.80 0.19 148 / 0.24);
+  --p-glow: oklch(0.85 0.18 148 / 0.45);
+
+  /*--------------------------- ink ---------------------------*/
+
+  /* Body copy is a desaturated phosphor, not white. Pure white
+     next to green reads as two colours; this keeps one. */
+  --fg: oklch(0.94 0.03 148);
+  --fg-2: oklch(0.80 0.035 148);
+  --fg-muted: oklch(0.64 0.035 148);
+  /* 0.585, not 0.48. This carries tags, dates, index numbers and
+     the gallery filters - all mono at ~11px - and at 0.48 it
+     measured 3.18:1, which fails AA for small text. 0.585 is
+     4.95:1. Do not darken it again without re-measuring. */
+  --fg-faint: oklch(0.585 0.03 148);
+
+  /*-------------------------- rules --------------------------*/
+
+  --rule: oklch(0.80 0.19 148 / 0.14);
+  --rule-strong: oklch(0.80 0.19 148 / 0.30);
+
+  /* Warning only. The one non-green on the site, so it actually
+     means something when it appears. */
+  --warn: oklch(0.80 0.16 75);
+
+  /* Back-compat aliases so component CSS keeps reading. */
+  --accent: var(--p);
+  --accent-hi: var(--p-hi);
+  --accent-soft: var(--p-soft);
+  --accent-line: var(--p-line);
+  --ok: var(--p);
+  --paper: var(--bg);
+  --paper-2: var(--bg-2);
+  --paper-3: var(--bg-3);
+  --ink: var(--fg);
+  --ink-2: var(--fg-2);
+  --ink-muted: var(--fg-muted);
+  --ink-faint: var(--fg-faint);
+
+  /*-------------------------- radii --------------------------*/
+
+  /* Square. A terminal has no rounded corners. */
+  --radius: 0px;
+  --radius-sm: 0px;
+  --radius-pill: 0px;
+
+  /*--------------------------- type ---------------------------*/
+
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  --step--2: clamp(0.700rem, 0.680rem + 0.10vw, 0.760rem);
+  --step--1: clamp(0.815rem, 0.790rem + 0.13vw, 0.885rem);
+  --step-0: clamp(0.955rem, 0.925rem + 0.18vw, 1.045rem);
+  --step-1: clamp(1.150rem, 1.070rem + 0.40vw, 1.400rem);
+  --step-2: clamp(1.600rem, 1.300rem + 1.50vw, 2.600rem);
+  --step-3: clamp(2.600rem, 1.700rem + 4.40vw, 5.800rem);
+  --step-4: clamp(3.400rem, 1.600rem + 8.60vw, 9.000rem);
+
+  /*------------------------- spacing -------------------------*/
+
+  --gutter: clamp(1.35rem, 5vw, 3.5rem);
+  --section-gap: clamp(5rem, 12vw, 10rem);
+  --measure: 58ch;
+  --max: 1180px;
+  --header-h: 68px;
+
+  /* The dot matrix pitch. Everything textural derives from it. */
+  --dot: 22px;
+
+  /*-------------------------- motion --------------------------*/
+
+  --out: cubic-bezier(0.16, 1, 0.3, 1);
+  --inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease: var(--out);
+
+  --t-1: 120ms;
+  --t-2: 200ms;
+  --t-3: 320ms;
+  --t-4: 560ms;
+  --t-5: 900ms;
+}
+
+/*------------------------- fallbacks -------------------------*/
+
+@supports not (color: oklch(0% 0 0)) {
+  :root {
+    --p-hi: #b8ffcf;
+    --p: #4ee08a;
+    --p-mid: #37b56c;
+    --p-dim: #1f7a48;
+    --p-faint: #145433;
+    --p-ghost: #0e3b24;
+    --p-soft: rgba(78, 224, 138, 0.1);
+    --p-line: rgba(78, 224, 138, 0.24);
+    --p-glow: rgba(78, 224, 138, 0.45);
+    --fg: #e6f6ec;
+    --fg-2: #b9d6c4;
+    --fg-muted: #85a892;
+    --fg-faint: #74947f;
+    --rule: rgba(78, 224, 138, 0.14);
+    --rule-strong: rgba(78, 224, 138, 0.3);
+    --warn: #e0b64e;
+  }
+}
+
+/*-------------------------- selection --------------------------*/
+
+::selection {
+  background: var(--p);
+  color: var(--bg);
+}

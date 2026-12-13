@@ -1,0 +1,243 @@
+/*==============================================================
+  Base - reset, typography, layout primitives
+==============================================================*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 2rem);
+  -webkit-text-size-adjust: 100%;
+  background: var(--bg);
+}
+
+/* The dot matrix. One radial-gradient tile at --dot pitch, masked
+   so it fades out down the page rather than tiling forever. This
+   is the site's only texture and everything else derives from it. */
+body {
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--p-ghost) 1px, transparent 1px);
+  background-size: var(--dot) var(--dot);
+  background-position: 0 0;
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.62;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: 'kern' 1, 'liga' 1;
+}
+
+img,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+}
+
+em {
+  font-style: italic;
+}
+
+/*-------------------------- typography --------------------------*/
+
+/* The serif appears at display sizes only. At 60px+ its high
+   stroke contrast is the whole point; at 16px it would just look
+   like a word processor. */
+h1,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--step-3);
+  line-height: 0.94;
+  color: var(--p-hi);
+  /* A 1px core plus one wide, faint halo. Phosphor bleeds a little;
+     it does not smear 40px across the screen. */
+  text-shadow:
+    0 0 1px oklch(0.96 0.10 148 / 0.6),
+    0 0 22px var(--p-glow);
+}
+
+h2 {
+  font-size: var(--step-2);
+  line-height: 1.04;
+}
+
+h3 {
+  font-family: var(--font-body);
+  font-size: var(--step-1);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.011em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* Every label, index, date and readout on the site. Uppercase
+   mono at small sizes is what gives an otherwise quiet page its
+   technical edge - and it is the only "styling" the meta gets. */
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  font-weight: 500;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--ink-muted);
+}
+
+/* Live numbers. Tabular is mandatory or a score counter shifts
+   its own layout on every hit. */
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'zero' 1;
+  letter-spacing: 0.01em;
+}
+
+/*------------------------- focus ring -------------------------*/
+
+/* Solid ink, offset. On paper there is no need for the three-band
+   ring a neon theme requires - one high-contrast outline is
+   unambiguous against every surface here. */
+:focus-visible {
+  outline: 2px solid var(--p);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
+}
+
+:focus-visible {
+  scroll-margin-block: calc(var(--header-h) + 2rem);
+}
+
+/*------------------------- primitives -------------------------*/
+
+.wrap {
+  width: 100%;
+  max-width: var(--max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  /* .wrap is a flex item in the header and footer; flex items
+     floor at min-content without this. */
+  min-width: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 300;
+  padding: 0.6em 1em;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: var(--radius-sm);
+  transform: translateY(-200%);
+  transition: transform var(--t-2) var(--out);
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+  outline-color: var(--accent);
+}
+
+.section {
+  position: relative;
+  padding-block: var(--section-gap);
+}
+
+/* One hairline above each section. This, plus alignment, is the
+   entire structural vocabulary - no cards containing cards, no
+   shadows, no filled panels. */
+.section + .section,
+.section--ruled {
+  border-top: 1px solid var(--rule);
+}
+
+/* Section heads are a two-column masthead: a mono index and title
+   on the left, the description on the right, hung off one rule. */
+.section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(1rem, 4vw, 3.5rem);
+  align-items: baseline;
+  margin-bottom: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.section-head__index {
+  display: block;
+  margin-bottom: 1.1rem;
+  color: var(--p);
+}
+
+.section-head p {
+  color: var(--ink-muted);
+  max-width: var(--measure);
+}
+
+.section-head .label {
+  display: block;
+}
+
+@media (max-width: 760px) {
+  .section-head {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+/* A quiet text link with a rule that thickens on hover. */
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--ink);
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--rule-strong);
+  transition: border-color var(--t-2) var(--out), color var(--t-2) var(--out),
+    gap var(--t-2) var(--out);
+}
+
+.link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  gap: 0.75rem;
+}
