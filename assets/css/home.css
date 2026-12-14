@@ -261,3 +261,7 @@ body{touch-action:pan-y pinch-zoom}
  .top.has-menu nav a:last-child{border-bottom:0}
  .top.has-menu nav a[aria-current=page]{color:var(--acc);text-decoration:none}
 }
+
+/* phones: no blue tap flash or text selection when tapping/holding the guy or the runner */
+html{-webkit-tap-highlight-color:transparent}
+#guy,.ground,.rplay,.runner,canvas{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
