@@ -63,6 +63,6 @@ ${pols}
 writeFileSync('scripts/brand/og-card.html', card)
 
 console.log(`Now render with Chrome (headless), from the repo root:
-  chrome --headless --hide-scrollbars --window-size=1200,630 --virtual-time-budget=4000 --screenshot=Images/og-card.png scripts/brand/og-card.html
+  chrome --headless --hide-scrollbars --window-size=1200,630 --virtual-time-budget=4000 --screenshot=Images/og-card.jpg scripts/brand/og-card.html
   chrome --headless --hide-scrollbars --default-background-color=00000000 --window-size=180,180 --screenshot=Images/apple-touch-icon.png scripts/brand/icon-180.html
   chrome --headless --hide-scrollbars --default-background-color=00000000 --window-size=32,32 --screenshot=Images/favicon-32.png scripts/brand/icon-32.html`)
