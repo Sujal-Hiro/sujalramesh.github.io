@@ -16,9 +16,8 @@ const rects = (rows, ox, oy, s) =>
 	rows.flatMap((row, y) => [...row].map((c, x) => c === '.' ? '' :
 		`<rect x="${ox + x * s}" y="${oy + y * s}" width="${s}" height="${s}" fill="${COL[c]}"/>`)).join('')
 
-// Icon: head and shoulders only (so he reads at 16px), on a rust tile that shows up on dark and light tab bars
-const BUST = GUY.slice(0, 8).map(r => r.slice(1, 10))
-const icon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" shape-rendering="crispEdges"><clipPath id="t"><rect width="20" height="20" rx="4"/></clipPath><g clip-path="url(#t)"><rect width="20" height="20" fill="${COL.b}"/>${rects(BUST, 1, 4, 2)}</g></svg>`
+// Icon: the full 11x12 guy at 2 units a pixel on a 32-unit dark tile
+const icon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges"><rect width="32" height="32" rx="7" fill="#0f0e0d"/>${rects(GUY, 5, 4, 2)}</svg>`
 writeFileSync('Images/favicon.svg', icon)
 
 mkdirSync('scripts/brand', { recursive: true })
@@ -69,5 +68,5 @@ console.log(`Now render with Chrome (headless), from the repo root:
   chrome --headless --hide-scrollbars --default-background-color=00000000 --window-size=32,32 --screenshot=Images/favicon-32.png scripts/brand/icon-32.html`)
 
 // Share image: the icon on its own, square, so chat apps show it as a thumbnail
-writeFileSync('scripts/brand/share-512.html', `<!DOCTYPE html><html><body style="margin:0;background:${COL.b}"><svg width="512" height="512" viewBox="0 0 20 20" shape-rendering="crispEdges" style="display:block"><rect width="20" height="20" fill="${COL.b}"/>${rects(BUST, 1, 4, 2)}</svg></body></html>`)
+writeFileSync('scripts/brand/share-512.html', `<!DOCTYPE html><html><body style="margin:0;background:#0f0e0d"><svg width="512" height="512" viewBox="0 0 32 32" shape-rendering="crispEdges" style="display:block"><rect width="32" height="32" fill="#0f0e0d"/>${rects(GUY, 5, 4, 2)}</svg></body></html>`)
 console.log(`  chrome --headless --hide-scrollbars --window-size=512,512 --screenshot=Images/share.jpg scripts/brand/share-512.html`)
