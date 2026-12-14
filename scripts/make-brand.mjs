@@ -67,3 +67,7 @@ console.log(`Now render with Chrome (headless), from the repo root:
   chrome --headless --hide-scrollbars --window-size=1200,630 --virtual-time-budget=4000 --screenshot=Images/og-card.jpg scripts/brand/og-card.html
   chrome --headless --hide-scrollbars --default-background-color=00000000 --window-size=180,180 --screenshot=Images/apple-touch-icon.png scripts/brand/icon-180.html
   chrome --headless --hide-scrollbars --default-background-color=00000000 --window-size=32,32 --screenshot=Images/favicon-32.png scripts/brand/icon-32.html`)
+
+// Share image: the icon on its own, square, so chat apps show it as a thumbnail
+writeFileSync('scripts/brand/share-512.html', `<!DOCTYPE html><html><body style="margin:0;background:${COL.b}"><svg width="512" height="512" viewBox="0 0 20 20" shape-rendering="crispEdges" style="display:block"><rect width="20" height="20" fill="${COL.b}"/>${rects(BUST, 1, 4, 2)}</svg></body></html>`)
+console.log(`  chrome --headless --hide-scrollbars --window-size=512,512 --screenshot=Images/share.jpg scripts/brand/share-512.html`)
