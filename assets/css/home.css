@@ -78,6 +78,11 @@ section.s{padding:clamp(60px,9vw,110px) 0 0}
 .bye{text-align:center;padding:clamp(80px,11vw,140px) 0 50px}
 .bye h2{font:400 clamp(44px,7vw,92px)/1 Gloock,serif}
 .bye .mail{display:inline-block;margin-top:22px;font:clamp(30px,3.4vw,40px) 'Nanum Pen Script',cursive;color:var(--acc);border-bottom:1px solid rgba(201,169,120,.4)}
+.bye .mail{cursor:pointer;transition:color .2s,border-color .2s}
+.bye .mail:hover{color:var(--ink);border-color:var(--ink)}
+.bye .mail:after{content:' ↗';font-family:'Work Sans';font-size:.5em;vertical-align:.35em}
+.mail-tip{display:block;height:20px;margin-top:6px;font-size:13.5px;color:#8fb08a;opacity:0;transition:opacity .3s}
+.mail-tip.on{opacity:1}
 .bye .btns{justify-content:center}
 footer{border-top:1px solid var(--line);padding:22px 0 30px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13.5px;color:var(--dim)}
 /* reveal */
