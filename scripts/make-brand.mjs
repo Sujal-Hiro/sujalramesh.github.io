@@ -16,8 +16,9 @@ const rects = (rows, ox, oy, s) =>
 	rows.flatMap((row, y) => [...row].map((c, x) => c === '.' ? '' :
 		`<rect x="${ox + x * s}" y="${oy + y * s}" width="${s}" height="${s}" fill="${COL[c]}"/>`)).join('')
 
-// Icon: 11x12 sprite at 2 units a pixel on a 32-unit dark tile
-const icon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges"><rect width="32" height="32" rx="7" fill="#0f0e0d"/>${rects(GUY, 5, 4, 2)}</svg>`
+// Icon: head and shoulders only (so he reads at 16px), on a rust tile that shows up on dark and light tab bars
+const BUST = GUY.slice(0, 8).map(r => r.slice(1, 10))
+const icon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" shape-rendering="crispEdges"><clipPath id="t"><rect width="20" height="20" rx="4"/></clipPath><g clip-path="url(#t)"><rect width="20" height="20" fill="${COL.b}"/>${rects(BUST, 1, 4, 2)}</g></svg>`
 writeFileSync('Images/favicon.svg', icon)
 
 mkdirSync('scripts/brand', { recursive: true })
